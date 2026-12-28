@@ -1,6 +1,7 @@
 """Small helpers shared by the other files."""
 import json, os, shutil, subprocess, sys, time, zlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(os.path.join(ROOT, "tmp"), exist_ok=True)
 
 
 def key(*a): return "%08x" % zlib.crc32(json.dumps(a, sort_keys=True).encode())
