@@ -1,5 +1,12 @@
 {
- "done": {},
+ "done": {
+  "01-the-printer-is-sorry.txt": {
+   "release": "short-the-printer-is-sorry",
+   "title": "The office printer says sorry before it happens",
+   "date": "2026-12-28",
+   "seconds": 47.67
+  }
+ },
  "failed": {},
- "last_run": ""
+ "last_run": "2026-12-28 18:08"
 }
