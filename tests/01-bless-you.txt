@@ -1,0 +1,68 @@
+TITLE: Bless You
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Milo: kid boy, side brown hair, red top, yellow apron, badge MILO, light skin, blue eyes, freckles
+  Grub: old big lady, bun, purple top, glasses, light skin, voice=bf_emma*0.92
+  Dave: tiny toy boy, short ginger hair, red top, yellow apron, badge DAVE, light skin
+  Milo2: tiny toy boy, side brown hair, red top, yellow apron, badge MILO, light skin, blue eyes, freckles
+  Ivy: kid girl, buns black hair, teal top, yellow apron, badge IVY, brown skin
+SCENE: toyshop, evening
+  [Milo at left] [Grub at right]
+  Narrator: Milo took the night job at the old toy shop. There were only three rules.
+  Grub (suspicious, crossarms): Rule one. Lock the door at nine.
+  Milo (happy, nod): Easy.
+  Grub (suspicious): Rule two. Never wind up the clown.
+  Milo (worried): Um. Okay.
+  Grub (evil, whisper): Rule three. If something sneezes, say bless you. Even if you're alone.
+  Milo (laughing, laugh): That's not a real rule!
+  Grub (calm): That's what Dave said.
+SCENE: toyshop, spooky night
+  [Milo at center] [Milo holds broom] [music mystery]
+  Narrator: At midnight, the shop went very quiet.
+  [sound clock]
+  [pause 0.5]
+  [camera wide] [light flicker]
+  Dave: Achoo!
+  [Milo puts down] [Milo shock]
+  Milo (scared): Who's there?
+  [Milo lookaround]
+  Narrator: Nobody. Just toys. Then he remembered rule three.
+  Milo (worried, shrug): Bless you?
+  [Dave appears on oncounter smoke]
+  [camera close Dave]
+  Dave (happy, wave): Thank you!
+  [music funny]
+  [Milo walks to counter]
+  [camera two Dave Milo]
+  Milo (shocked): You can talk?
+  Dave (happy): Only to polite people. I'm Dave. I had your job.
+  Milo (scared, gasp): You're the last guy?
+  Dave (sad, shrug): I forgot rule three.
+  Milo (worried): And what about the clown?
+  [camera extreme Dave]
+  Dave (scared, whisper): We don't talk about the clown.
+SCENE: toyshop, spooky night
+  [Milo at counter] [Dave at oncounter] [music tense]
+  [camera push Milo]
+  Narrator: Then Milo's nose began to tickle.
+  [Milo sneezes]
+  Milo (sleepy): Ah. Ah. Achoo!
+  [camera two Milo Dave]
+  [pause 0.7]
+  Milo (scared, beg): Dave? Say it! Please say it!
+  [camera close Dave]
+  [Dave lookaround]
+  Dave (smug): Sorry, Milo. It gets so lonely up here.
+  [camera zoompunch Milo] [light red]
+  Milo (shocked, scream): Dave!
+SCENE: toyshop, evening
+  [Ivy at left] [Grub at right] [Milo2 at oncounter] [Dave at oncounter2] [music spooky]
+  Narrator: The next evening, the shop had a new worker.
+  Grub (evil, crossarms): Rule three. If something sneezes, say bless you.
+  Ivy (laughing, laugh): That's not a real rule!
+  [camera close Milo2]
+  [Milo2 sneezes]
+  Milo2 (sad): Achoo.
+  [camera push Milo2]
+  Narrator: Would you remember to say it?

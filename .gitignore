@@ -1,0 +1,10 @@
+big/
+work/
+out/
+bin/
+tmp/
+result.json
+venv/
+vendor/sfx/
+__pycache__/
+.DS_Store

@@ -1,0 +1,44 @@
+name: Make a Short
+on:
+  schedule:
+    - cron: "7 11 * * 2,5"      # Tuesday and Friday, 11:07 in India
+      timezone: "Asia/Kolkata"
+    - cron: "37 13 * * 2,5"     # second chance: does nothing if the first one already made today's Short
+      timezone: "Asia/Kolkata"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Leave empty for the next Short. Type a number (for example 01) for a test that publishes nothing."
+        default: ""
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: make-short
+env:
+  TZ: Asia/Kolkata
+  GH_TOKEN: ${{ github.token }}
+  BIG: ${{ github.workspace }}/big
+  KOKORO: ${{ github.workspace }}/big/kokoro
+  CHROME: ${{ github.workspace }}/big/chrome-linux64/chrome
+  HF_HUB_OFFLINE: "1"
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with: { path: big, key: "big-${{ hashFiles('setup.sh', 'voices.sha256') }}" }
+      - name: Get the tools ready
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-liberation unzip
+          pip install -q -r requirements.txt && pip freeze
+          bash setup.sh
+          nproc; ffmpeg -version | head -1; "$CHROME" --version
+      - name: Speed test
+        run: python tests/bench.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: test, path: "work/bench", retention-days: 5 }
