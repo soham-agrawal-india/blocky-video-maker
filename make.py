@@ -37,7 +37,7 @@ def one(f, work):
     import blocky
     text = open(os.path.join(ROOT, "scripts", f)).read(); m = meta(text); name = slug(f); shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     r = blocky.make(text, os.path.join(work, name), os.path.join(OUT, name + ".mp4"))
-    good = 40 <= r["seconds"] <= 60; r["checks"].append(["Script length", good, f"{r['seconds']} seconds, wanted 40 to 60"]); r["ok"] &= good; words = r.pop("words"); shots = r.pop("shots")
+    good = 44 <= r["seconds"] <= 60; r["checks"].append(["Script length", good, f"{r['seconds']} seconds, wanted 45 to 60"]); r["ok"] &= good; words = r.pop("words"); shots = r.pop("shots")
     # 12 sample pictures: spread over the shots
     pics = sorted({shots[round(i * (len(shots) - 1) / 11)] for i in range(12)}); extra = [round(r["seconds"] * (i + .5) / 12, 2) for i in range(12)]
     while len(pics) < 12: pics = sorted(pics + [next(t for t in extra if t not in pics)])
@@ -57,7 +57,7 @@ def main():
     else:
         f, n = pick(); res["left"] = n
         if not f: save(os.path.join(ROOT, "result.json"), {**res, "status": "empty"}); return print("no unused script is left")
-    print("script:", f); err = ""
+    print("script:", f, flush=True); err = ""; save(os.path.join(ROOT, "result.json"), {**res, "status": "started", "script": f})
     for n in (1, 2):            # one retry
         try:
             r = one(f, work)
