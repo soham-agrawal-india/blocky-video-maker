@@ -65,7 +65,7 @@ Two Shorts a week need 8 or 9 scripts a month. [README.md](README.md) explains h
 
 **Let Claude write them.** On claude.ai, paste this:
 
-> Read README.md, FIX_FROM_SCHOOL.md and two files in the `scripts` folder of github.com/soham-agrawal-india/blocky-video-maker. Write 8 new scripts in exactly the same format, numbered after the last one. Each is 125 to 150 spoken words, funny and a little spooky, with a strong first 2 seconds and a real twist. Use different places, people and endings. Not every one starts with a rule. Search the web for each idea and drop any that is close to existing work. Use only words that the README lists. No brand names and no real people.
+> Read README.md, FIX_FROM_SCHOOL.md and two files in the `scripts` folder of (paste the address of this repo here). Write 8 new scripts in exactly the same format, numbered after the last one. Each is 125 to 150 spoken words, funny and a little spooky, with a strong first 2 seconds and a real twist. Use different places, people and endings. Not every one starts with a rule. Search the web for each idea and drop any that is close to existing work. Use only words that the README lists. No brand names and no real people.
 
 Claude can give you the text, and you paste it as above. If the GitHub connector is on in Claude's settings and may write, you can also ask Claude to put the files in the repo.
 
@@ -73,7 +73,7 @@ Claude can give you the text, and you paste it as above. If the GitHub connector
 
 On claude.ai, paste this together with the text of the issue:
 
-> This is from my repo github.com/soham-agrawal-india/blocky-video-maker. Read FIX_FROM_SCHOOL.md, README.md, make.py and the script named in the issue. Tell me the cause in simple words and give me the complete repaired file.
+> This is from my repo (paste the address of this repo here). Read FIX_FROM_SCHOOL.md, README.md, make.py and the script named in the issue. Tell me the cause in simple words and give me the complete repaired file.
 
 If Claude needs the log: open the red run → click the red step → copy the last 40 lines.
 
