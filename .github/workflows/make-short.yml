@@ -8,13 +8,13 @@ on:
   workflow_dispatch:
     inputs:
       test:
-        description: "Leave empty for the next Short. Type a number (for example 01) for a test that publishes nothing."
+        description: "Leave empty for the next Short. Type a script number (01) or bless-you for a test that publishes nothing."
         default: ""
 permissions:
   contents: write
   issues: write
 concurrency:
-  group: make-short
+  group: make-short-${{ inputs.test }}
 env:
   TZ: Asia/Kolkata
   GH_TOKEN: ${{ github.token }}

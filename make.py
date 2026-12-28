@@ -16,7 +16,7 @@ def load(f, d):
 def save(f, x):
     with open(f, "w") as h: json.dump(x, h, indent=1, ensure_ascii=False); h.write("\n")
 def meta(text): return {k.lower(): v.strip() for k, v in re.findall(r"^#\s*(TITLE|DESCRIPTION|TAGS)\s*:\s*(.+)$", text, re.M | re.I)}
-def scripts(): return sorted(f for f in os.listdir(os.path.join(ROOT, "scripts")) if f.endswith(".txt"))
+def scripts(d="scripts"): p = os.path.join(ROOT, d); return sorted(f for f in (os.listdir(p) if os.path.isdir(p) else []) if f.endswith(".txt"))
 def slug(f): return re.sub(r"^\d+-|\.txt$", "", f)
 
 
@@ -35,7 +35,7 @@ def pick():
 
 def one(f, work):
     import blocky
-    text = open(os.path.join(ROOT, "scripts", f)).read(); m = meta(text); name = slug(f); shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
+    text = open(os.path.join(ROOT, "scripts", f)).read(); m = meta(text); name = slug(os.path.basename(f)); shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     r = blocky.make(text, os.path.join(work, name), os.path.join(OUT, name + ".mp4"))
     good = 44 <= r["seconds"] <= 60; r["checks"].append(["Script length", good, f"{r['seconds']} seconds, wanted 45 to 60"]); r["ok"] &= good; words = r.pop("words"); shots = r.pop("shots")
     # 12 sample pictures: spread over the shots
@@ -53,7 +53,7 @@ def notes(r):
 
 def main():
     mode = sys.argv[1]; work = os.path.join(ROOT, "work"); os.makedirs(work, exist_ok=True); res = {"status": "", "left": 0}
-    if mode == "test": f = next(x for x in scripts() + ["../tests/" + y for y in sorted(os.listdir(os.path.join(ROOT, "tests"))) if y.endswith(".txt")] if os.path.basename(x).startswith(sys.argv[2]))
+    if mode == "test": f = next(x for x in scripts() + ["../tests/" + y for y in scripts("tests")] if sys.argv[2].lower() in (os.path.basename(x)[:2], slug(os.path.basename(x))))
     else:
         f, n = pick(); res["left"] = n
         if not f: save(os.path.join(ROOT, "result.json"), {**res, "status": "empty"}); return print("no unused script is left")

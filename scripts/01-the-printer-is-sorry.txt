@@ -1,0 +1,48 @@
+# TITLE: The office printer says sorry before it happens
+# DESCRIPTION: Gus finds a letter in the printer. It says sorry about his coffee. His coffee is fine. For now. Original story. Animated by computer, with a computer voice. #shorts #funny #office #animation #scarystory
+# TAGS: shorts, funny, office, animation, scary story, printer, office story, mystery, blocky animation, 3d animation, twist ending
+TITLE: The Printer Is Sorry
+MODE: blocky
+MUSIC: funny
+CAST:
+  Gus: man, short brown hair, light blue shirt, glasses, light skin, tie red, voice=am_liam*1.0
+  Priya: woman, pony black hair, orange jacket, brown skin, voice=af_nova*1.03
+  Printer: ghost, voice only, voice=bm_fable*0.92
+SCENE: office, day
+  [Gus at left] [Priya at right] [Gus holds paper]
+  Gus (confused, read): Dear Gus. We are very sorry about your coffee.
+  Priya (confused): What happened to your coffee?
+  Gus (happy, shrug): Nothing! It's right there.
+  [light shake] [sound pop]
+  [camera zoompunch Gus]
+  Gus (shocked, lookdown): It was right there.
+  [music mystery]
+  [Priya holds paper]
+  Priya (scared, read): There's another one. Dear Gus. We are very sorry about your trousers.
+  Gus (panic, freeze): What about my trousers?
+  [sound pop]
+  [camera extreme Gus]
+  Gus (embarrassed): Never mind.
+  Priya (laughing, laugh): At least it's a polite printer.
+SCENE: office, evening
+  [Gus at left] [Priya at right] [music tense]
+  Narrator: By six o'clock it had said sorry about the chair, the window, and Kevin.
+  Priya (worried, whisper): Who is Kevin?
+  Gus (scared): Exactly.
+  [camera low Gus]
+  Gus (angry, point): Stop it! Stop doing this to us!
+  Printer: I don't do it. I only know about it. I'm trying to be polite.
+  Priya (hopeful, beg): Then could you tell us a bit earlier?
+  Printer: I did. Nobody ever reads the first page.
+  Gus (confused): There's a first page?
+SCENE: office, night
+  [Gus at left] [Priya at right] [music spooky]
+  Narrator: So they went through the bin. And there it was. Page one.
+  [Gus holds paper]
+  Gus (scared, read): Dear everyone. Please go home before nine. Do not stop to read this.
+  [sound clock]
+  Priya (scared, lookaround): What time is it?
+  [camera push Gus]
+  Gus (worried, gasp): One minute to nine.
+  Printer: I really am very sorry.
+  [light dark] [sound boom]
