@@ -8,7 +8,7 @@ CAST:
   Theo: man, short black hair, navy uniform, cap navy, brown skin, voice=am_liam*0.98
   Vera: old woman, bun, grey hair, dark green coat, pale skin, glasses, voice=bf_emma*0.92
 SCENE: museum, night
-  [Theo at left] [Theo holds flashlight] [Vera at right]
+  [Theo at left] [Vera at right]
   Vera (angry, point): What are you doing out of your box?
   Theo (confused): I'm the new night guard.
   Vera (suspicious, read): No. You are exhibit nine. Night guard, about nineteen ninety. Do not feed.

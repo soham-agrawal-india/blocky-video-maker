@@ -7,19 +7,20 @@ MUSIC: funny
 CAST:
   Milo: man, curly blond hair, orange shirt, blue pants, tan skin, voice=am_liam*1.04
   Greta: old woman, bun, grey hair, purple coat, glasses, light skin, voice=bf_isabella*0.94
-SCENE: beach, day
+SCENE: beach, day, floor=dry
   [Milo at center] [Milo holds letter]
   Milo (confused, read): Gone out. Back at six. Signed, the sea.
   [Greta enters from right]
   Greta (calm): Oh dear. It hasn't done that since I was a girl.
   Milo (shocked): The sea can just leave?
+  [camera medium Greta]
   Greta (serious, nod): It gets one evening off every sixty years.
   [camera close Milo]
   Milo (worried): And where does it go?
   Greta (happy, shrug): Where would you go, if you'd been at the seaside all your life?
   Milo (confused, think): Somewhere with no sand.
   Greta (happy, nod): Clever boy.
-SCENE: beach, evening
+SCENE: beach, evening, floor=dry
   [Milo at left] [Greta at right] [music mystery]
   Narrator: Six o'clock came. The sea did not.
   Milo (worried, lookaround): It's late.

@@ -7,14 +7,14 @@ def probe(f): return json.loads(run(["ffprobe", "-v", "error", "-show_streams", 
 
 
 
-def flat_parts(video, tall):
+def flat_parts(video, tall, least=.03):
     """moments when a bright picture has almost no detail: the camera is inside or right against something"""
     import numpy as np
     w, h = (54, 96) if tall else (96, 54)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"fps=5,scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:, 3:int(h * .52)].astype(np.int16)
     e = (np.abs(np.diff(a, axis=2)).max(3) > 14).mean((1, 2)); lit = a.mean((1, 2, 3)) > 40; out = []; n = 0
-    for i, b in enumerate(list((e < .03) & lit) + [False]):
+    for i, b in enumerate(list((e < least) & lit) + [False]):
         if b: n += 1
         else:
             if n >= 3: out.append(((i - n) / 5, n / 5))
@@ -22,7 +22,8 @@ def flat_parts(video, tall):
     return out
 
 
-def check(video, srt, total, W, H, fps, words=None, cues=None, black_ok=1.2):
+def check(video, srt, total, W, H, fps, words=None, cues=None, black_ok=1.2, wide=()):
+    # wide: moments of wide shots. They may show much empty sky, so only a picture with almost nothing in it is wrong there
     R = []; add = lambda n, ok, d="": R.append([n, bool(ok), str(d)])
     p = probe(video); v = next(s for s in p["streams"] if s["codec_type"] == "video"); a = next((s for s in p["streams"] if s["codec_type"] == "audio"), None)
     dv, da = float(v["duration"]), float(a["duration"]) if a else 0
@@ -34,7 +35,7 @@ def check(video, srt, total, W, H, fps, words=None, cues=None, black_ok=1.2):
     fr = [(float(x), float(y)) for x, y in zip(re.findall(r"freeze_start: ([\d.]+)", r), re.findall(r"freeze_duration: ([\d.]+)", r))]
     add("No frozen pictures", not fr, "none" if not fr else "frozen at " + ", ".join(f"{x:.1f}s for {y:.1f}s" for x, y in fr[:6]))
     if W < H:
-        fl = flat_parts(video, True); add("Camera never blocked", not fl, "none" if not fl else "nearly empty picture at " + ", ".join(f"{x:.1f}s for {y:.1f}s" for x, y in fl[:6]))
+        inw = lambda f: any(a <= f[0] + f[1] / 2 <= b for a, b in wide); fl = [f for f in flat_parts(video, True) if not inw(f)] + [f for f in flat_parts(video, True, .006) if inw(f)]; add("Camera never blocked", not fl, "none" if not fl else "nearly empty picture at " + ", ".join(f"{x:.1f}s for {y:.1f}s" for x, y in fl[:6]))
     I = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); pk = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r); L = float(I[-1]) if I else -99
     add("Loudness for YouTube", -17.5 < L < -11.5 and (not pk or float(pk[-1]) <= 0), f"{L} LUFS, highest peak {pk[-1] if pk else '?'} dB")
     si = re.findall(r"silence_duration: ([\d.]+)", r); add("No long silence", not si, "none" if not si else f"{len(si)} silent parts, longest {max(map(float, si)):.1f}s")

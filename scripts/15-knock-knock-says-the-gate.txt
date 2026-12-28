@@ -15,13 +15,12 @@ SCENE: castle, day
   Pip (happy, whisper): Ooh, that's a good one.
   Gate (cold): Tired. I've heard it. Next.
   [sound boom] [light shake]
-  [Knight fall]
   [camera close Pip]
   Pip (scared): What happens if I'm not funny?
   Knight (sad): My mother always laughs at that one.
   Gate (evil): Ask the last man. He is a very small rug now.
 SCENE: castle, evening
-  [Gate at center] [Pip at left] [music tense]
+  [Gate at right] [Pip at left] [music tense]
   Pip (scared, shiver): Um. Knock knock.
   Gate (confused): What?
   Pip (worried): You have to say, who's there.
@@ -32,7 +31,7 @@ SCENE: castle, evening
   Pip (happy): You.
   Gate (confused): You who?
 SCENE: castle, evening
-  [Gate at center] [Pip at left] [music happy]
+  [Gate at right] [Pip at left] [music happy]
   Pip (excited, wave): Yoo hoo to you too!
   [pause 0.4]
   Gate (laughing, laugh): Oh! Oh, that's awful! That's so bad!

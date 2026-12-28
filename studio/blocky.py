@@ -30,7 +30,7 @@ def make(text, folder, out, W=1080, H=1920):
             job.log(f"part {i + 1} of {len(todo)}: {b - a:.1f} s of video, {r['frames']} pictures in {r['sec']:.0f} s")
         parts.append(f)
     job.timed("drawing", t0); concat(parts, wav, out, tl["dur"]); subs.srt(tl["words"], out[:-4] + ".srt")
-    R = checks.check(out, out[:-4] + ".srt", tl["dur"], W, H, fps, tl["words"], caps); job.timed("everything", T0)
+    R = checks.check(out, out[:-4] + ".srt", tl["dur"], W, H, fps, tl["words"], caps, wide=[(x["t0"], x["t1"]) for s in tl["scenes"] for x in s["shots"] if x["type"] in ("wide", "two", "top")]); job.timed("everything", T0)
     for r in R: job.log(("PASS " if r[1] else "FAIL ") + r[0] + ": " + r[2])
     return {"title": tl["title"], "seconds": round(tl["dur"], 2), "ok": all(r[1] for r in R), "checks": R, "times": job.d["times"],
             "shots": [round(x["t0"] + min(x["t1"] - x["t0"], 3) * .55, 2) for s in tl["scenes"] for x in s["shots"]], "words": tl["words"]}

@@ -6,8 +6,8 @@ MODE: blocky
 MUSIC: adventure
 CAST:
   Brina: woman, pony red hair, silver top, light skin, voice=af_nova*1.02
-  Smog: big monster, dark red, voice=am_onyx*0.86
-SCENE: cave, night
+  Smog: big monster, orange, voice=am_onyx*0.86
+SCENE: cave, evening
   [Smog at right] [Brina at left] [Brina holds sword]
   Brina (angry, heropose): Dragon! I have come to steal your gold!
   Smog (happy): Oh, please do! Take it! Take all of it!
@@ -17,7 +17,7 @@ SCENE: cave, night
   Brina (shocked): A dragon who's allergic to gold?
   Smog (embarrassed): Mum was so disappointed. Ah. Ah. Ah.
   [Smog sneeze] [sound boom] [light shake]
-SCENE: cave, spooky night
+SCENE: cave, evening
   [Smog at right] [Brina at left] [music funny]
   Brina (worried, cough): Those were my eyebrows.
   Smog (embarrassed): They'll grow back. Mine didn't.

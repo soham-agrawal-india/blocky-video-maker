@@ -5,7 +5,7 @@ TITLE: One Large Pizza
 MODE: blocky
 MUSIC: funny
 CAST:
-  Dash: man, curly brown hair, red shirt, cap red, light skin, voice=am_liam*1.08
+  Dash: man, short brown hair, red shirt, cap red, light skin, voice=am_liam*1.08
   Captain: old man, beard, white hair, blue uniform, brown skin, voice=bm_george*0.95
 SCENE: space, night
   [Captain at right] [Dash enters from door] [Dash holds pizza]

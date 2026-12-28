@@ -6,17 +6,18 @@ MODE: blocky
 MUSIC: spooky
 CAST:
   Tess: woman, bob red hair, blue shirt, light skin, freckles, voice=af_nova*1.04
+  Mona2: woman, voice only, voice=bf_emma*1.0
   Mona: woman, long black hair, green shirt, brown skin, glasses, voice=bf_emma*1.0
 SCENE: attic, day
   [Tess at center] [Tess wave]
   [camera medium Tess]
   Tess (shocked, freeze): That is not my face.
-  Mona: Hi! Your reflection is off this week. I'm the substitute.
+  Mona2: Hi! Your reflection is off this week. I'm the substitute.
   [camera zoompunch Tess]
   Tess (scared, scream): You don't even look like me!
-  Mona: I know. They told me it was a small mirror and nobody comes up here.
+  Mona2: I know. They told me it was a small mirror and nobody comes up here.
   Tess (confused, headscratch): Where is mine?
-  Mona: On holiday. Somewhere with no glass.
+  Mona2: On holiday. Somewhere with no glass.
   Tess (angry): She could have left a note!
 SCENE: attic, evening
   [Tess at left] [Mona appears on right sparkle] [music funny]

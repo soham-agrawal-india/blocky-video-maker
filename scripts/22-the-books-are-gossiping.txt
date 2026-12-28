@@ -9,7 +9,7 @@ CAST:
   Atlas: ghost, voice only, voice=bm_george*0.86
   Diary: ghost, voice only, voice=bf_emma*1.1
 SCENE: library, night
-  [Wren at table] [Wren holds book]
+  [Wren at center] [Wren holds book]
   Diary: She's skipping again. She always skips the sad parts.
   [camera zoompunch Wren]
   Wren (scared, lookaround): Who said that?

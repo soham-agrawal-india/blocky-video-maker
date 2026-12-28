@@ -4,7 +4,7 @@ from make import ROOT, load, slug, scripts
 from publish import issue, sh
 TAG, TITLE = sys.argv[1:3]; IN = os.path.join(ROOT, "in"); text, files, missing = [], [], []
 for f in scripts("extra"):
-    n = slug(f); d = os.path.join(IN, "files-" + n); c = load(os.path.join(d, "out", "checks.json"))
+    n = slug(f); d = os.path.join(IN, "files-" + n); c = load(os.path.join(d, "out", "checks.json"), None)
     if not c or not c.get("ok"): missing.append(n); continue
     os.replace(os.path.join(d, "out", "checks.json"), os.path.join(d, "out", n + "-checks.json"))
     files += [os.path.join(d, "out", n + x) for x in (".mp4", ".srt", "-checks.json")]

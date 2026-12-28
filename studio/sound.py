@@ -182,7 +182,7 @@ def mix(tl, out):
     y = v[:, None] * 1.0 + e * .8 + mus * mg[:, None] + bed[:, None]; q = int(min(.6, tl["dur"] / 4) * SR); y[-q:] *= np.linspace(1, 0, q)[:, None] ** .7
     y = np.tanh(y * 1.15) * .8; tmp = out + ".raw.wav"
     with wave.open(tmp, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())
-    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-t", f"{tl['dur']:.4f}", out], capture_output=True, text=True); os.remove(tmp)
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.7:level=disabled:attack=3:release=60", "-ar", "48000", "-t", f"{tl['dur']:.4f}", out], capture_output=True, text=True); os.remove(tmp)
     if r.returncode: raise RuntimeError(r.stderr[-500:])
 
 

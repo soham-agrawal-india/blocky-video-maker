@@ -7,8 +7,10 @@ MUSIC: spooky
 CAST:
   Ben: man, side brown hair, green jumper, light skin, glasses, voice=am_michael*1.05
   Hours: old woman, bun, white hair, black coat, pale skin, voice=bf_isabella*0.88
+  Hours2: old woman, voice only, voice=bf_isabella*0.88
 SCENE: livingroom, night
   [Ben at left]
+  [camera push Ben]
   [sound knock]
   Hours: Good evening. I've come to collect your hour.
   [Hours enters from door]
@@ -35,9 +37,9 @@ SCENE: bedroom, spooky night
   Narrator: That night Ben woke up at two o'clock exactly.
   [sound creak]
   Ben (scared, whisper): Hello? Is somebody there?
-  Hours: He says hello. He says you snore.
+  Hours2: He says hello. He says you snore.
   Ben (embarrassed): Sorry.
-  Hours: He says it's all right. He sings.
+  Hours2: He says it's all right. He sings.
   Ben (shocked): You're still here?
   [camera extreme Ben]
-  Hours: Oh, yes. I live in three until four.
+  Hours2: Oh, yes. I live in three until four.

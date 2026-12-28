@@ -20,7 +20,7 @@ SCENE: basement, night
   Rosa (scared, whisper): Why would a step only be there when we leave?
   [sound creak]
 SCENE: basement, spooky night
-  [Rosa at center] [Rosa holds flashlight] [music tense]
+  [Rosa at center] [music tense]
   Narrator: So she waited in the dark, until something flat came home.
   [light shake] [sound thud]
   Rosa (determined, point): Stop! I know you're not a real step!

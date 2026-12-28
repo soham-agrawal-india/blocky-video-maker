@@ -1,5 +1,5 @@
 # TITLE: This statue is still playing hide and seek
-# DESCRIPTION: The statue in the park has its hands over its eyes. It is not sad. It is counting, and it has nearly finished. Original story. Animated by computer, with a computer voice. #shorts #statue #park #scarystory #animation
+# DESCRIPTION: The statue in the park never moves. It is not sad. It is counting, and it has nearly finished. Original story. Animated by computer, with a computer voice. #shorts #statue #park #scarystory #animation
 # TAGS: shorts, statue, park, scary story, animation, spooky, hide and seek, blocky animation, 3d animation, twist ending
 TITLE: Still Counting
 MODE: blocky
@@ -9,7 +9,7 @@ CAST:
   Uncle: man, side black hair, brown coat, tan skin, moustache, voice=am_echo*1.0
   Stone: monster, grey, voice=am_onyx*0.8
 SCENE: park, day
-  [Stone at center] [Jo at left] [Uncle at right]
+  [Stone at right] [Jo at left] [Uncle at back]
   [Stone hide]
   Jo (sad, point): Why is that statue crying?
   Uncle (happy): He's not crying. He's been like that for two hundred years.
@@ -20,7 +20,7 @@ SCENE: park, day
   Uncle (laughing): What a clever little speaker.
   Jo (scared, whisper): Uncle. He's counting.
 SCENE: park, evening
-  [Stone at center] [Jo at left] [music tense]
+  [Stone at right] [Jo at left] [music tense]
   Narrator: So Jo came back alone, just before dark.
   Jo (determined, wave): Excuse me. What are you counting to?
   Stone (happy, hide): Ten million. Then I go and find them.

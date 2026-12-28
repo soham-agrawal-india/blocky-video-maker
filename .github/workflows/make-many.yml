@@ -8,9 +8,16 @@ on:
       title:
         description: "Title of the Release"
         default: "More Shorts, ready to import"
+      names:
+        description: "Only these scripts, with spaces between them (empty = all)"
+        default: ""
+      from_run:
+        description: "Number of an earlier run whose finished Shorts go into the same Release (empty = none)"
+        default: ""
 permissions:
   contents: write
   issues: write
+  actions: read
 concurrency:
   group: make-many
 env:
@@ -27,7 +34,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: l
-        run: python3 -c "from make import scripts,slug;import json;print('names='+json.dumps([slug(f) for f in scripts('extra')]))" >> "$GITHUB_OUTPUT"
+        env: { NAMES: "${{ inputs.names }}" }
+        run: python3 -c "from make import scripts,slug;import json,os;w=os.environ['NAMES'].split();print('names='+json.dumps([slug(f) for f in scripts('extra') if not w or slug(f) in w]))" >> "$GITHUB_OUTPUT"
   make:
     needs: list
     runs-on: ubuntu-24.04
@@ -62,5 +70,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: |
           mkdir -p in; gh run download "$GITHUB_RUN_ID" -p 'files-*' -D in
+          if [ -n "$FROM_RUN" ]; then gh run download "$FROM_RUN" -p 'files-*' -D in; fi
           python3 collect.py "$TAG" "$TITLE"
-        env: { TAG: "${{ inputs.tag }}", TITLE: "${{ inputs.title }}" }
+        env: { TAG: "${{ inputs.tag }}", TITLE: "${{ inputs.title }}", FROM_RUN: "${{ inputs.from_run }}" }

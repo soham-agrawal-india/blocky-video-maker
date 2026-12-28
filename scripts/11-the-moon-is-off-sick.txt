@@ -5,8 +5,8 @@ TITLE: The Moon Is Off Sick
 MODE: blocky
 MUSIC: funny
 CAST:
-  Ada: woman, bun, black hair, white suit, dark skin, voice=af_heart*1.03
-  Rex: man, spiky blond hair, orange suit, light skin, voice=am_fenrir*1.02
+  Ada: woman, bun, black hair, white top, dark skin, voice=af_heart*1.03
+  Rex: man, spiky blond hair, orange top, light skin, voice=am_fenrir*1.02
   Moon: ghost, voice only, voice=bf_isabella*0.85
 SCENE: space, night
   [Ada at left] [Ada phone] [Rex at right]

@@ -27,15 +27,17 @@ SCENE: shop, evening
   Ravi (scared): For how long?
   Mags (sad, sigh): Some of the eggs have names now.
   [sound bell]
-  [Buyer appears on center smoke]
+  [Buyer appears on back smoke]
+  [camera medium Buyer]
   Buyer (happy): Ooh. Is that one still warm?
   [camera extreme Ravi]
   Ravi (scared, whisper): Mags. Help me.
 SCENE: shop, night
-  [Ravi at left] [Mags at right] [Buyer at center] [music mystery]
+  [Ravi at left] [Mags at right] [Buyer at back] [music mystery]
   Mags (hopeful, think): Wait! I know! You could buy yourself!
   Ravi (excited): Yes! Here! Four pounds! Keep the change!
   [sound bell]
+  [camera medium Buyer]
   Buyer (sad, sulk): Oh. I had a shelf ready.
   Ravi (happy, cheer): I'm free! I own me!
   Mags (happy, clap): Would you like your receipt?

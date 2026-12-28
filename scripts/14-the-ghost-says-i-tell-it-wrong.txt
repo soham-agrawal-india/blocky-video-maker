@@ -9,7 +9,7 @@ CAST:
   Lila: woman, pony black hair, yellow jacket, dark skin, voice=af_sarah*1.05
   Agnes: ghost, voice=bf_isabella*0.96
 SCENE: forest, night
-  [Finn at left] [Lila at right] [Finn holds flashlight]
+  [Finn at left] [Lila at right]
   Finn (evil, whisper): And then the headless lady screamed, and she ate all nine children!
   Agnes: I did not!
   [camera zoompunch Finn]
@@ -25,10 +25,12 @@ SCENE: forest, spooky night
   Lila (confused): So what really happened?
   Agnes (calm): It was raining. They were lost. I made soup. They went home.
   Finn (bored, shrug): That's not very scary.
+  [camera medium Agnes]
   Agnes (sad, sigh): I know. Every year somebody adds a bit. Last year I had claws.
   Finn (guilty): That was me. Sorry.
   [camera close Lila]
   Lila (happy): Then tell it yourself! Tell it the right way!
+  [camera push Agnes]
   Agnes (embarrassed): Oh. Nobody's ever asked. All right.
 SCENE: forest, spooky night
   [Finn at left] [Lila at right] [Agnes at center] [music mystery]
@@ -36,6 +38,7 @@ SCENE: forest, spooky night
   Lila (happy): That's nice.
   Finn (sleepy, yawn): Is there a scary bit?
   [music tense]
+  [camera medium Agnes]
   Agnes (serious): And they said, thank you. But who is that standing behind you?
   Finn (scared, lookaround): And who was it?
   [camera extreme Agnes]

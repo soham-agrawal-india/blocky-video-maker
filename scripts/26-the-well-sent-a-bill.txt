@@ -10,7 +10,8 @@ CAST:
 SCENE: livingroom, day
   [Cora at left]
   [sound knock]
-  [Clark enters from door] [Clark holds paper]
+  [Clark enters from door]
+  [camera medium Clark]
   Clark (serious): Cora Bell? I'm from the wishing well. You owe us eleven thousand pounds.
   Cora (shocked): I threw in one penny! I was seven!
   Clark (serious, nod): Yes. And you asked for a horse, a sister, and to fly.
@@ -36,6 +37,7 @@ SCENE: street, night
   Cora (happy, laugh): Keep it. I was seven.
   [music spooky]
   Clark (worried): I'm afraid it's already on the way.
-  [sound whoosh] [light wind]
+  [sound whoosh]
   [camera low Cora]
-  Cora (panic, lookdown): Clark? Clark! Why is the ground getting smaller?
+  [Cora floats]
+  Cora (panic): Clark? Clark! Why is the ground getting smaller?

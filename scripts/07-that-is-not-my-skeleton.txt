@@ -7,6 +7,7 @@ MUSIC: funny
 CAST:
   Sam: man, spiky brown hair, red shirt, tan skin, voice=am_puck*1.02
   Doctor: woman, bob black hair, white coat, glasses, brown skin, voice=af_heart*1.0
+  Bones2: man, voice only, voice=bm_fable*0.95
   Bones: man, bald, white shirt, white pants, pale skin, voice=bm_fable*0.95
 SCENE: hospital, day
   [Sam at bedside] [Doctor at right] [Doctor holds paper]
@@ -18,15 +19,15 @@ SCENE: hospital, day
   Doctor (serious, nod): Yes. He must be very uncomfortable.
   Sam (shocked): He must be very folded!
   [sound creak]
-  Bones: I am, actually.
+  Bones2: I am, actually.
   [camera zoompunch Sam]
   Sam (panic, freeze): My knee just talked.
 SCENE: hospital, night
   [Sam at left] [Doctor at right] [music mystery]
-  Bones: I have been folded up for thirty years. And you never, ever stretch.
+  Bones2: I have been folded up for thirty years. And you never, ever stretch.
   Sam (guilty): I'm so sorry, Kenneth.
   Doctor (confused, think): So where is Sam's own skeleton?
-  Bones: We swapped coats at a party. I'm afraid we swapped a bit too much.
+  Bones2: We swapped coats at a party. I'm afraid we swapped a bit too much.
   Sam (scared): Then he's walking around with mine!
   [camera low Doctor]
   Doctor (shocked, point): Sam. Look at the door.

@@ -6,12 +6,11 @@ MODE: blocky
 MUSIC: mystery
 CAST:
   Noor: woman, long black hair, green jacket, tan skin, voice=af_nova*1.02
-  Inspector: big man, navy uniform, cap navy, moustache, pale skin, voice=bm_george*0.93
+  Inspector: big man, navy uniform, short brown hair, cap navy, moustache, pale skin, voice=bm_george*0.93
   Hippo: big monster, purple, voice=am_onyx*0.9
 SCENE: bus, night
-  [Noor at seat] [Noor sleep]
+  [Noor at seat] [Inspector at center] [Noor sits]
   Inspector: Tickets, please.
-  [Inspector appears on center smoke]
   Noor (sleepy, yawn): Here. One ticket to the coast.
   Inspector (serious, shake): That's for the bus, miss. I need the one for the dream.
   [camera extreme Noor]

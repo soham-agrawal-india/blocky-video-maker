@@ -30,7 +30,7 @@ SCENE: toyshop, evening
   Otto (serious, nod): I see. Wait here.
   Narrator: He came back with his grandmother's umbrella. It was black, and as big as a tent.
 SCENE: street, night
-  [Otto at left] [Puff at right] [music warm]
+  [Otto at left] [Puff at right] [Puff holds umbrella] [music warm]
   Otto (happy): No charge. Hold on tight.
   Puff (happy, bounce): Thank you! Nobody's ever been kind to me. They mostly just go indoors.
   Otto (sad): Will you be all right up there?
