@@ -1,0 +1,40 @@
+# TITLE: This pizza is 400 years late
+# DESCRIPTION: Dash delivers a pizza to a spaceship. The order is 400 years old, and the customer still wants his money back. Original story. Animated by computer, with a computer voice. #shorts #pizza #space #funny #animation
+# TAGS: shorts, pizza, space, funny, animation, comedy, scary story, blocky animation, 3d animation, twist ending
+TITLE: One Large Pizza
+MODE: blocky
+MUSIC: funny
+CAST:
+  Dash: man, curly brown hair, red shirt, cap red, light skin, voice=am_liam*1.08
+  Captain: old man, beard, white hair, blue uniform, brown skin, voice=bm_george*0.95
+SCENE: space, night
+  [Captain at right] [Dash enters from door] [Dash holds pizza]
+  Dash (happy, wave): Large pizza, no olives! Sorry I'm late!
+  Captain (furious, point): Late? We ordered that in the year twenty-one hundred!
+  Dash (confused): What year is it now?
+  Captain (angry): Twenty-five hundred!
+  [camera close Dash]
+  Dash (embarrassed): The traffic was terrible.
+  Captain (sad): My great great grandfather ordered it. We've passed the hunger down.
+  Dash (guilty): I can offer you a free garlic bread.
+SCENE: space, spooky night
+  [Captain at right] [Dash at left] [Dash holds pizza] [music mystery]
+  Dash (confused, headscratch): But I only left the shop twenty minutes ago.
+  Captain (serious): At nearly the speed of light, boy. For you it's twenty minutes.
+  [camera extreme Dash]
+  Dash (shocked): So everybody I know is gone?
+  Captain (guilty): I'm sorry. Would you like some pizza?
+  Dash (crying, cry): Yes please.
+  Narrator: So the two of them sat down in the dark, and opened the box.
+SCENE: space, night
+  [Captain at right] [Dash at left] [music warm]
+  Captain (dreamy, eat): Four hundred years. And it's still warm.
+  Dash (happy): That's the bag. It's a very good bag.
+  [music tense]
+  Captain (confused, lookdown): Wait. What are these?
+  [camera zoompunch Dash]
+  Dash (panic): Olives.
+  Captain (furious, stomp): Take it back!
+  Dash (scared): But that's another four hundred years!
+  [camera push Captain]
+  Captain (cold, crossarms): We'll wait.

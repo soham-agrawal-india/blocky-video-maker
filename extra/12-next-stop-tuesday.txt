@@ -1,0 +1,49 @@
+# TITLE: This bus stops at next Tuesday
+# DESCRIPTION: Omar has a test on Monday, so he buys a ticket to Tuesday. The driver never sells returns, and somebody is already sitting at the back. Original story. Animated by computer, with a computer voice. #shorts #funny #timetravel #animation #bus
+# TAGS: shorts, funny, timetravel, animation, bus, time travel story, school test, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Next Stop Tuesday
+MODE: blocky
+MUSIC: funny
+CAST:
+  Omar: kid boy, curly black hair, green hoodie, tan skin, backpack red
+  Dot: old lady, bun, navy jacket, glasses, light skin, voice=bf_emma*0.95
+  Omar2: kid boy, curly black hair, green hoodie, tan skin, backpack red, voice=am_puck*1.02
+SCENE: bus, evening
+  [Dot at center] [Omar at left]
+  Omar (excited): One ticket to Tuesday, please!
+  Dot (calm, hips): Next Tuesday? That's popular. What's wrong with Monday?
+  Omar (embarrassed, shrug): Maths test.
+  Dot (suspicious): One way only, dear. I don't do returns.
+  Omar (happy): Even better!
+  Dot (serious, point): And whatever you skip, somebody else has to do.
+  Omar (smug): Who would want to go back to Monday?
+SCENE: bus, night
+  [Omar at seat] [Dot at back] [Omar sits] [music mystery]
+  Narrator: The bus drove through Sunday very fast. Monday went past the window, looking angry.
+  [light flicker]
+  Omar (proud, stretch): Easiest test of my life.
+  Omar (worried, lookaround): Did Monday just look at me?
+  Dot (calm): Don't wave at it. It gets ideas.
+  [Omar2 appears on center]
+  [camera zoompunch Omar2]
+  Omar2 (furious, point): You!
+  Omar (shocked, gasp): Me?
+  Omar2 (angry): Somebody had to sit in your chair on Monday. Guess who the school sent for?
+  [camera two Omar Omar2]
+  Omar (worried): How did we do?
+  Omar2 (sleepy, sigh): Four out of fifty.
+  [camera close Omar]
+  Omar (happy, shrug): Out of fifty? That's nearly five!
+  Omar2 (furious, stomp): And I had to do gym class. In your shorts!
+SCENE: bus, day
+  [Omar at left] [Omar2 at right] [Dot at back] [music spooky]
+  Dot (happy, bigwave): Tuesday! Everybody off!
+  Omar (confused, lookaround): Which one of us goes home?
+  Omar2 (evil, crossarms): The one who studied.
+  Omar (scared): But you got four!
+  Omar2 (smug): That's four more than you.
+  [Omar2 runs to frontright]
+  [camera push Omar]
+  Omar (scared, beg): Wait! Dot! When is the next bus?
+  [camera close Dot]
+  Dot (happy): For you? Yesterday.

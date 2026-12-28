@@ -1,0 +1,50 @@
+# TITLE: Be quiet. The swimming pool is asleep.
+# DESCRIPTION: Kai wants to be the first one in. The lifeguard has a different problem: the water is snoring. Original story. Animated by computer, with a computer voice. #shorts #funny #pool #animation #scarystory
+# TAGS: shorts, funny, pool, animation, scarystory, swimming pool, lifeguard, spooky story, blocky animation, 3d animation, twist ending
+TITLE: The Pool Is Asleep
+MODE: blocky
+MUSIC: happy
+CAST:
+  Kai: kid boy, spiky black hair, orange top, blue shorts, tan skin
+  Mara: woman, pony blond hair, red top, red shorts, tan skin, badge SOS, voice=af_nova*1.02
+  Pool: ghost, voice only, voice=am_onyx*0.62
+SCENE: pool, day
+  [Kai at left] [Mara at right]
+  Kai (excited, bounce): Cannonball!
+  Mara (panic, stop): Shh! Not today!
+  Kai (confused): Why not?
+  Mara (worried, whisper): Listen.
+  [pause 0.4]
+  Pool: Zzz. Zzz.
+  [camera extreme Kai]
+  Kai (shocked, whisper): Is the water snoring?
+  Kai (confused, lookdown): Water doesn't sleep!
+  Mara (serious): You try being jumped on all day.
+  Mara (serious, nod): It was up all night. There was a leak.
+  [camera two Kai Mara]
+  Kai (laughing): What happens if it wakes up?
+  Mara (scared, whisper): Ask the last lifeguard. He's in the clouds now.
+  Kai (scared): Which cloud?
+  Mara (sad, point): The one shaped like a whistle.
+SCENE: pool, day
+  [Kai at left] [Mara at right] [music mystery]
+  Narrator: Kai was very careful. He put in one toe. It was a cold toe.
+  [Kai tiptoe]
+  Pool: Who did that?
+  [light shake] [sound boom]
+  [camera zoompunch Kai]
+  Kai (panic, freeze): Nobody! Go back to sleep!
+  Pool: I can't. I need a glass of water.
+  [camera close Mara]
+  Mara (confused, shrug): You are a glass of water.
+  Pool: Nobody ever asks how I feel about that.
+SCENE: pool, evening
+  [Kai at left] [Mara at right] [music warm]
+  Narrator: So they did what you do with anybody who can't sleep. They read it a story.
+  [Kai holds book]
+  Kai (sleepy, read): And the little puddle lived happily ever after.
+  Pool: Again.
+  Mara (sleepy, yawn): That's the ninth time.
+  Kai (worried): What if we just stop?
+  [camera push Kai]
+  Pool: Again. Or I get out.

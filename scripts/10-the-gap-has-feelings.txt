@@ -1,0 +1,45 @@
+# TITLE: Nobody ever asks the gap how it feels
+# DESCRIPTION: Every train, every day, a voice says to mind the gap. Tonight Kit does. And the gap has a lot to say. Original story. Animated by computer, with a computer voice. #shorts #train #funny #scarystory #animation
+# TAGS: shorts, train, funny, scary story, animation, station, comedy, blocky animation, 3d animation, twist ending
+TITLE: The Gap Has Feelings
+MODE: blocky
+MUSIC: funny
+CAST:
+  Kit: man, side black hair, orange hoodie, tan skin, voice=am_puck*1.0
+  Gap: ghost, voice only, voice=am_onyx*0.82
+  June: woman, short red hair, navy uniform, cap navy, light skin, voice=bf_isabella*1.02
+SCENE: station, night
+  [Kit at center] [Kit holds glowphone]
+  Gap: Forty years they've been told to mind me. And not one of them ever has.
+  [camera zoompunch Kit]
+  Kit (scared, lookaround): Who said that?
+  Gap: Down here. Between the train and you.
+  Kit (shocked, lookdown): You're the gap?
+  Gap: They step over me. They drop chips in me. Nobody says, how are you, gap?
+  [camera close Kit]
+  Kit (guilty): Okay. How are you, gap?
+  Gap: Empty.
+  Kit (embarrassed): Yes. I walked into that one.
+  Gap: Please don't. That's my whole point.
+SCENE: station, spooky night
+  [Kit at left] [music mystery]
+  Narrator: Kit missed four trains. The gap told him everything.
+  Kit (sad, kneel): So what would make you happy?
+  Gap: I would like to be full. Just once.
+  Kit (suspicious): Full of what?
+  Gap: Oh, nothing alive. I'm not a monster. I'm a lack of something.
+  [June enters]
+  June (confused, hips): Sir, why are you talking to the platform?
+  Kit (serious): It's lonely.
+  [camera low June]
+  June (shocked): You're the first person who noticed.
+SCENE: station, day
+  [Kit at left] [June at right] [music warm]
+  Narrator: So all that week, people brought it things. Socks. Old letters. One tuba.
+  June (happy, clap): It's full! It's finally full!
+  Kit (happy): How do you feel?
+  Gap: Wonderful. But I'm not a gap now. So I'll have to move.
+  [music spooky] [light shake] [sound boom]
+  June (worried): Move where?
+  [camera extreme Kit]
+  Kit (scared, lookdown): June. Why is there a gap between us?

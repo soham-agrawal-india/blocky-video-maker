@@ -1,0 +1,40 @@
+# TITLE: You need a ticket for that dream
+# DESCRIPTION: Noor falls asleep on the last train. Then someone taps on her dream and asks to see a ticket. Original story. Animated by computer, with a computer voice. #shorts #dream #funny #train #scarystory
+# TAGS: shorts, dream, funny, train, scary story, animation, comedy, blocky animation, 3d animation, twist ending
+TITLE: The Dream Inspector
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Noor: woman, long black hair, green jacket, tan skin, voice=af_nova*1.02
+  Inspector: big man, navy uniform, cap navy, moustache, pale skin, voice=bm_george*0.93
+  Hippo: big monster, purple, voice=am_onyx*0.9
+SCENE: bus, night
+  [Noor at seat] [Noor sleep]
+  Inspector: Tickets, please.
+  [Inspector appears on center smoke]
+  Noor (sleepy, yawn): Here. One ticket to the coast.
+  Inspector (serious, shake): That's for the bus, miss. I need the one for the dream.
+  [camera extreme Noor]
+  Noor (shocked): I'm asleep?
+  Inspector (serious, point): You're in a field with a hippo. Economy sleep doesn't include hippos.
+  Noor (confused): There's a class of sleep?
+SCENE: farm, spooky night
+  [Noor at left] [Inspector at right] [Hippo at back] [music funny]
+  Noor (shocked, lookaround): Oh. There really is a hippo.
+  Hippo (embarrassed, wave): Evening.
+  Inspector (serious, write): One hippo. Flying, without a permit. And no trousers.
+  Noor (embarrassed): Me or the hippo?
+  Inspector (suspicious): Both of you.
+  [camera close Noor]
+  Noor (sad, beg): I can't pay! What happens to people who can't pay?
+  Inspector (cold, crossarms): They get the free one. With the exam. And the long corridor.
+SCENE: farm, spooky night
+  [Noor at left] [Inspector at center] [Hippo at right] [music tense]
+  Narrator: Then the hippo put up his hand.
+  Hippo (worried): Excuse me. I think there's been a mistake. She isn't dreaming me.
+  Inspector (confused): No?
+  [camera push Hippo]
+  Hippo (guilty, sulk): No. I'm asleep in the zoo. This is my dream.
+  Noor (panic): Then who am I?
+  Hippo (embarrassed): I don't know. You were just here when I came in.
+  Inspector (happy, bow): You, miss, are an extra. Extras travel free.

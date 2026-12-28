@@ -1,0 +1,42 @@
+# TITLE: Twelve steps down, thirteen steps up
+# DESCRIPTION: Every night Rosa counts the cellar stairs. There are twelve on the way down. Tonight she met the other one. Original story. Animated by computer, with a computer voice. #shorts #scarystory #stairs #basement #animation
+# TAGS: shorts, scary story, stairs, basement, animation, funny, spooky, blocky animation, 3d animation, twist ending
+TITLE: Thirteen Steps Up
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Rosa: girl, buns brown hair, orange top, light skin, freckles, voice=af_bella*1.1
+  Dad: big man, short brown hair, blue shirt, beard, light skin, voice=am_michael*0.95
+  Step: ghost, voice only, voice=am_onyx*0.85
+SCENE: basement, night
+  [Rosa at left] [Dad at right]
+  Rosa (worried, countfingers): Dad. It's twelve steps down. And thirteen steps up.
+  Dad (laughing): Then you counted wrong.
+  Rosa (serious, crossarms): I counted forty times.
+  Rosa (serious): And once with a pencil.
+  Dad (happy, shrug): So one of them is only there when we leave. Good night, Rosa!
+  [Dad leaves]
+  [camera extreme Rosa]
+  Rosa (scared, whisper): Why would a step only be there when we leave?
+  [sound creak]
+SCENE: basement, spooky night
+  [Rosa at center] [Rosa holds flashlight] [music tense]
+  Narrator: So she waited in the dark, until something flat came home.
+  [light shake] [sound thud]
+  Rosa (determined, point): Stop! I know you're not a real step!
+  Step: Please don't shout. I've had people on me all day.
+  Rosa (shocked): What are you?
+  Step: I'm shy. I wanted to be near a family. This was the only job going.
+  [camera close Rosa]
+  Rosa (sad): But everyone walks on you.
+  Step: Yes. But you do it so gently.
+SCENE: basement, day
+  [Rosa at left] [Dad at right] [music warm]
+  Narrator: So Rosa kept the secret. And she always jumped over number thirteen.
+  Dad (confused, headscratch): Funny. I counted them today. You were right.
+  Rosa (happy, shrug): Told you.
+  [music spooky]
+  Dad (happy): So I fixed it. I nailed the extra one down.
+  [camera zoompunch Rosa]
+  Rosa (shocked, gasp): Which one did you nail?
+  Dad (confused): The one that said ouch.

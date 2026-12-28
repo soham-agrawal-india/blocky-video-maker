@@ -1,0 +1,40 @@
+# TITLE: The night guard is exhibit nine
+# DESCRIPTION: Theo starts work as a guard at the museum. His boss has one odd question: why is he not in his glass box? Original story. Animated by computer, with a computer voice. #shorts #museum #scarystory #animation #mystery
+# TAGS: shorts, museum, scary story, animation, mystery, funny, night guard, blocky animation, 3d animation, twist ending
+TITLE: Exhibit Nine
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Theo: man, short black hair, navy uniform, cap navy, brown skin, voice=am_liam*0.98
+  Vera: old woman, bun, grey hair, dark green coat, pale skin, glasses, voice=bf_emma*0.92
+SCENE: museum, night
+  [Theo at left] [Theo holds flashlight] [Vera at right]
+  Vera (angry, point): What are you doing out of your box?
+  Theo (confused): I'm the new night guard.
+  Vera (suspicious, read): No. You are exhibit nine. Night guard, about nineteen ninety. Do not feed.
+  Theo (laughing): That's funny. Is that a joke for new people?
+  Vera (cold): I have never made a joke in this building.
+  [camera extreme Vera]
+  Vera (serious): When did you last go home, Theo?
+  Theo (confused, think): Well. I went. No. Hang on.
+SCENE: museum, spooky night
+  [Theo at center] [music mystery]
+  Narrator: So he walked round to room nine. There was an empty glass box. And a small warm chair.
+  Theo (scared, lookaround): There's a sandwich in here. It has one bite out of it.
+  Theo (sad): I like that sandwich.
+  [sound creak]
+  [Vera appears on right]
+  Vera (calm): Every year you get out. Every year you guard the place so well that I let you.
+  [camera close Theo]
+  Theo (sad, sigh): So I'm not even a real guard?
+  Vera (happy): You're the best one we ever made.
+SCENE: museum, night
+  [Theo at left] [Vera at right] [music warm]
+  Theo (hopeful): Then can I keep doing it? At night, when it's shut?
+  Vera (happy, nod): Of course you can.
+  [music spooky]
+  Theo (confused, point): One thing. If I'm exhibit nine, who is that lady in box ten?
+  [camera push Vera]
+  Vera (confused): Box ten is empty.
+  [camera low Theo]
+  Theo (scared, read): It says, museum boss. About eighteen eighty.

@@ -1,0 +1,41 @@
+# TITLE: The furniture is voting on who has to leave
+# DESCRIPTION: Lou wakes up on the floor. The furniture is having a meeting, and Lou is the first thing on the list. Original story. Animated by computer, with a computer voice. #shorts #furniture #funny #house #animation
+# TAGS: shorts, furniture, funny, house, animation, comedy, scary story, blocky animation, 3d animation, twist ending
+TITLE: The Sofa Voted No
+MODE: blocky
+MUSIC: funny
+CAST:
+  Lou: man, bun, brown hair, grey shirt, tan skin, beard, voice=am_michael*1.06
+  Sofa: ghost, voice only, voice=am_onyx*0.84
+  Lamp: ghost, voice only, voice=bf_emma*1.08
+SCENE: livingroom, night
+  [Lou at center]
+  Sofa: All those who want the man to leave, creak now.
+  [sound creak]
+  [camera zoompunch Lou]
+  Lou (shocked, freeze): Is that about me?
+  Lamp: Oh no. He's awake. Everybody act normal.
+  Lou (angry, point): I bought you! I bought every one of you!
+  Sofa: You bought me in a sale. You told all your friends. I was standing right there.
+SCENE: livingroom, spooky night
+  [Lou at left] [music tense]
+  Lou (scared): What have I done wrong?
+  Lamp: You eat crisps on him. You call me the ugly one.
+  Lou (guilty): I didn't know you could hear!
+  Sofa: Nine years you've lain on my face. Have you ever asked to sit?
+  [camera close Lou]
+  Lou (sad, beg): Please. I'll do better. I'll use a plate.
+  Lamp: He said plate. Did you hear that? He said plate!
+  Lou (hopeful): And a napkin!
+  Sofa: Fine. We vote again.
+SCENE: livingroom, day
+  [Lou at center] [music happy]
+  Narrator: He stayed, by one vote. He has been very polite ever since.
+  Lou (happy, bow): Good morning, sofa. May I?
+  Sofa: You may.
+  Lou (happy): And thank you, whoever voted for me. Was it the lamp?
+  Lamp: Not me.
+  [music spooky]
+  Sofa: Not me. It came from the big wardrobe.
+  [camera extreme Lou]
+  Lou (scared, whisper): I don't have a wardrobe.

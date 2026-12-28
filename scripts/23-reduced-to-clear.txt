@@ -1,0 +1,43 @@
+# TITLE: Someone put a sale sticker on me
+# DESCRIPTION: Ravi finds a yellow sticker on his back. It says reduced to clear. And there is already a customer. Original story. Animated by computer, with a computer voice. #shorts #shopping #funny #scarystory #animation
+# TAGS: shorts, shopping, funny, scary story, animation, comedy, shop, blocky animation, 3d animation, twist ending
+TITLE: Reduced to Clear
+MODE: blocky
+MUSIC: funny
+CAST:
+  Ravi: man, curly black hair, teal shirt, brown skin, voice=am_liam*1.02
+  Mags: woman, short grey hair, purple top, light skin, voice=bf_isabella*1.03
+  Buyer: big ghost, voice=am_onyx*0.85
+SCENE: shop, day
+  [Ravi at left] [Mags at right]
+  Mags (serious, point): Sir, you can't leave. You haven't been paid for.
+  Ravi (confused): I'm a customer.
+  Mags (suspicious, read): There's a sticker on your back. Reduced to clear. Three ninety-nine.
+  [camera zoompunch Ravi]
+  Ravi (shocked): Four pounds? That's all?
+  Mags (guilty, shrug): It was forty this morning. You've got a small dent.
+  Ravi (angry, pointself): That is my nose!
+  Mags (serious): I don't make the prices, sir.
+SCENE: shop, evening
+  [Ravi at left] [Mags at right] [music tense]
+  Ravi (panic, spin): Take it off! I can't reach it!
+  Mags (serious, shake): I'm not allowed. It's store policy.
+  Ravi (worried): So what happens at closing time?
+  Mags (sad): They put you in the big basket by the door. With the odd socks and the Easter eggs.
+  Ravi (scared): For how long?
+  Mags (sad, sigh): Some of the eggs have names now.
+  [sound bell]
+  [Buyer appears on center smoke]
+  Buyer (happy): Ooh. Is that one still warm?
+  [camera extreme Ravi]
+  Ravi (scared, whisper): Mags. Help me.
+SCENE: shop, night
+  [Ravi at left] [Mags at right] [Buyer at center] [music mystery]
+  Mags (hopeful, think): Wait! I know! You could buy yourself!
+  Ravi (excited): Yes! Here! Four pounds! Keep the change!
+  [sound bell]
+  Buyer (sad, sulk): Oh. I had a shelf ready.
+  Ravi (happy, cheer): I'm free! I own me!
+  Mags (happy, clap): Would you like your receipt?
+  [music spooky] [camera push Mags]
+  Mags (worried, read): Oh dear. It says you're only guaranteed for thirty days.

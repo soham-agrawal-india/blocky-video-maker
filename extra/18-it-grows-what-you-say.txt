@@ -1,0 +1,52 @@
+# TITLE: This plant grows any word you say
+# DESCRIPTION: Ivo finds a plant that grows whatever you tell it. Then his sister says the one word you should never say to it. Original story. Animated by computer, with a computer voice. #shorts #funny #scarystory #animation #plants
+# TAGS: shorts, funny, scarystory, animation, plants, magic plant, greenhouse, spooky story, blocky animation, 3d animation, twist ending
+TITLE: It Grows What You Say
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Ivo: kid boy, side black hair, white top, green apron, brown skin
+  Lena: teen girl, pony red hair, purple hoodie, light skin, voice=af_heart*1.06
+  Lena2: teen girl, pony red hair, purple hoodie, light skin, voice=af_heart*0.92
+SCENE: greenhouse, day
+  [Ivo at left] [Lena at right]
+  Ivo (excited, point): Say a word to it. Any word.
+  Lena (bored, crossarms): This is stupid. Pizza.
+  Ivo (happy): Wait for it.
+  [light green] [sound pop]
+  [Lena holds pizza]
+  [camera zoompunch Lena]
+  Lena (shocked): It grew a pizza!
+  Ivo (excited, bounce): I've had a trumpet, three hats, and a very small bus!
+  Ivo (proud): The bus driver was very nice about it.
+  [light on]
+  Lena (excited): Balloon!
+  [Lena holds balloon] [sound pop]
+  Ivo (worried, stop): Careful. It hears everything.
+  Lena (happy): What was the worst word?
+  Ivo (embarrassed): I sneezed. We don't go in that corner.
+SCENE: greenhouse, evening
+  [Ivo at left] [Lena at right] [music tense]
+  Narrator: They filled the whole greenhouse. And then the plant went quiet, and it leaned in.
+  Ivo (scared, whisper): What did you say to it?
+  Lena (worried, shrug): Nothing.
+  [sound boom] [light dark]
+  Ivo (panic): You said nothing? You said nothing to it?
+  [camera extreme Ivo]
+  Narrator: And so it grew nothing. It was round and black, and it was hungry.
+SCENE: greenhouse, spooky night
+  [Ivo at left] [Lena at right] [music spooky]
+  Narrator: The hats went in. The trumpet went in. The very small bus went in.
+  Ivo (scared, backaway): It's eating everything!
+  Lena (panic): How do you feed a nothing?
+  Ivo (worried): You don't! That's the problem!
+  Lena (scared, scream): Make it stop! Say something!
+  Ivo (panic, shout): Something!
+  [light flash] [sound pop]
+  [Lena2 appears on center]
+  [camera reveal Lena2]
+  Lena2 (calm, wave): Hello. I'm something.
+  [camera two Ivo Lena]
+  Lena (confused): Something what?
+  Lena2 (smug): Something is always better than nothing.
+  Ivo (scared, facepalm): I didn't say.

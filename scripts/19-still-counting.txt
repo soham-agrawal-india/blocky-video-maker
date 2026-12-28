@@ -1,0 +1,44 @@
+# TITLE: This statue is still playing hide and seek
+# DESCRIPTION: The statue in the park has its hands over its eyes. It is not sad. It is counting, and it has nearly finished. Original story. Animated by computer, with a computer voice. #shorts #statue #park #scarystory #animation
+# TAGS: shorts, statue, park, scary story, animation, spooky, hide and seek, blocky animation, 3d animation, twist ending
+TITLE: Still Counting
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Jo: girl, long blond hair, pink top, light skin, voice=af_bella*1.1
+  Uncle: man, side black hair, brown coat, tan skin, moustache, voice=am_echo*1.0
+  Stone: monster, grey, voice=am_onyx*0.8
+SCENE: park, day
+  [Stone at center] [Jo at left] [Uncle at right]
+  [Stone hide]
+  Jo (sad, point): Why is that statue crying?
+  Uncle (happy): He's not crying. He's been like that for two hundred years.
+  Jo (worried): That's a long time to be sad.
+  [camera close Jo]
+  Jo (confused, listen): He's whispering.
+  Stone (calm, hide): Nine million and four. Nine million and five.
+  Uncle (laughing): What a clever little speaker.
+  Jo (scared, whisper): Uncle. He's counting.
+SCENE: park, evening
+  [Stone at center] [Jo at left] [music tense]
+  Narrator: So Jo came back alone, just before dark.
+  Jo (determined, wave): Excuse me. What are you counting to?
+  Stone (happy, hide): Ten million. Then I go and find them.
+  Jo (worried): Find who?
+  Stone (happy, hide): Everyone who was playing. They hid so well.
+  [camera extreme Jo]
+  Jo (sad): I think they went home. A very long time ago.
+  Stone (sad): Nobody ever told me it was over.
+  Jo (sad): Didn't anybody come back for you?
+SCENE: park, spooky night
+  [Stone at right] [Jo at left] [music warm]
+  Jo (happy, kneel): I'll play. Count again. A short one.
+  Stone (excited, bounce): Really? To ten?
+  Stone (happy): I am very good at ten.
+  Jo (happy, run_scared): To ten!
+  [Jo leaves]
+  Narrator: She hid behind the big tree. And there was already someone there.
+  [music spooky]
+  [Uncle appears on left]
+  [camera push Uncle]
+  Uncle (scared, shh): Shh. Get your own place. I've been here since eighteen thirty.

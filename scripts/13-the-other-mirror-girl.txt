@@ -1,0 +1,41 @@
+# TITLE: My reflection is off today, this is her replacement
+# DESCRIPTION: Tess looks in the attic mirror. The girl in there is not her reflection. She is only covering for a few days. Original story. Animated by computer, with a computer voice. #shorts #mirror #scarystory #funny #animation
+# TAGS: shorts, mirror, scary story, funny, animation, spooky, reflection, blocky animation, 3d animation, twist ending
+TITLE: The Substitute
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Tess: woman, bob red hair, blue shirt, light skin, freckles, voice=af_nova*1.04
+  Mona: woman, long black hair, green shirt, brown skin, glasses, voice=bf_emma*1.0
+SCENE: attic, day
+  [Tess at center] [Tess wave]
+  [camera medium Tess]
+  Tess (shocked, freeze): That is not my face.
+  Mona: Hi! Your reflection is off this week. I'm the substitute.
+  [camera zoompunch Tess]
+  Tess (scared, scream): You don't even look like me!
+  Mona: I know. They told me it was a small mirror and nobody comes up here.
+  Tess (confused, headscratch): Where is mine?
+  Mona: On holiday. Somewhere with no glass.
+  Tess (angry): She could have left a note!
+SCENE: attic, evening
+  [Tess at left] [Mona appears on right sparkle] [music funny]
+  Mona (happy, wave): There. It's easier if I just come out.
+  Tess (panic, backaway): Please go back in!
+  Mona (worried, read): I've got some notes here. You brush your teeth badly, and on Sundays you practise winning a prize.
+  Tess (embarrassed, facepalm): That's private!
+  Mona (happy, clap): No, no! It's a lovely speech!
+  [camera close Tess]
+  Tess (suspicious): When is she coming back?
+SCENE: attic, spooky night
+  [Tess at left] [Mona at right] [music spooky]
+  Mona (guilty): That's the thing. She sent a card. She isn't.
+  Tess (shocked): She quit?
+  Mona (sad, nod): She says she wants to find out what her own face looks like.
+  Tess (sad, sigh): I never even said thank you.
+  Tess (sad): Every morning for thirty years. And I just looked at my hair.
+  [camera push Mona]
+  Mona (calm): You can tell her. She's just moved in next door.
+  [sound knock]
+  [camera extreme Tess]
+  Tess (scared, whisper): Why is she knocking with my hand?

@@ -1,0 +1,51 @@
+# TITLE: The scarecrow is hiding from the crow
+# DESCRIPTION: Barley the scarecrow has one job, and he is terrified of it. So he pays a small girl to scare the crow for him. Original story. Animated by computer, with a computer voice. #shorts #funny #farm #animation #scarystory
+# TAGS: shorts, funny, farm, animation, scarystory, scarecrow, crow story, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Scarecrow Wanted
+MODE: blocky
+MUSIC: funny
+CAST:
+  Barley: man, spiky blond hair, brown jacket, tan skin, cap brown, scarf red, voice=am_echo*1.0
+  Juno: small kid girl, buns brown hair, orange top, light skin, voice=af_bella*1.18
+  Crow: tiny creature, black, scale=.6, voice=am_onyx*0.7
+SCENE: farm, day
+  [Barley at hay] [Barley hides] [Juno at left]
+  [camera two Juno Barley]
+  Juno (confused, peek): Why is the scarecrow behind the hay?
+  Barley (scared, whisper): Shh! It's here.
+  Juno (confused): What's here?
+  Barley (scared, shiver): The crow.
+  Juno (laughing, laugh): You're a scarecrow!
+  Barley (embarrassed): It's a job title. Not a promise.
+  Juno (confused): Have you ever scared anything?
+  Barley (proud): A sheep, once. It was asleep.
+  [camera two Barley Juno]
+  Barley (hopeful, beg): I'll give you all my buttons if you scare it for me.
+SCENE: farm, evening
+  [Juno at left] [music tense]
+  Narrator: So Juno stood in the field, and she waited. The sun went down.
+  [light flicker]
+  [Crow appears on right smoke]
+  [camera low Crow]
+  Crow (evil): Good evening.
+  Juno (scared, gasp): You're very big for a crow.
+  Crow (calm): I'm not a crow. I ate the crow.
+  Crow (evil): And then I ate the scarecrow before him.
+  [camera extreme Juno]
+  Juno (worried, whisper): Boo?
+  Narrator: It was a very small boo.
+  Crow (laughing, laugh): Oh, that's lovely. Do it again.
+SCENE: farm, night
+  [Barley at hay] [Crow at right] [Juno at left] [music spooky]
+  [Barley walks to center]
+  Narrator: And then somebody made of straw did the bravest thing in the world.
+  Barley (angry, openarms): Boo!
+  [light shake] [sound boom]
+  [camera hero Barley]
+  Crow (scared, scream): Ah! It moves! Nobody said it moves!
+  [Crow runs to offright]
+  [camera close Juno]
+  Juno (excited, cheer): You did it! Can I keep the buttons?
+  Barley (shocked): I scared something? Me?
+  Barley (dreamy): Please. I need to go and faint.
+  [Barley faints]

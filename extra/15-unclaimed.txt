@@ -1,0 +1,42 @@
+# TITLE: A box in Lost Property had my name on it
+# DESCRIPTION: Bea only wants her umbrella back. The man at Lost Property has a box for her, and it has been waiting for eleven years. Original story. Animated by computer, with a computer voice. #shorts #mystery #funny #animation #scarystory
+# TAGS: shorts, mystery, funny, animation, scarystory, lost and found, station story, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Unclaimed
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Bea: girl, long black hair, red coat, brown skin, scarf white, voice=af_nova*1.08
+  Mr Fig: old man, balding, green jacket, moustache, light skin, badge FIG, voice=bm_lewis*0.95
+SCENE: station, evening
+  [Bea at left] [Mr Fig at right] [Mr Fig holds book]
+  Bea (worried): Hello. I lost an umbrella. Blue, with ducks.
+  Mr Fig (calm, read): Ducks, ducks, ducks. No. But I have something else for Bea.
+  Bea (shocked, pointself): I didn't tell you my name.
+  [Mr Fig holds box]
+  Mr Fig (serious): It's on the box. Lost on a Tuesday. Eleven years ago.
+  Mr Fig (whisper): I shake it every Christmas. It giggles.
+  Bea (confused, headscratch): I was five. What did I lose?
+  Mr Fig (calm, shrug): You were very small. You didn't even notice.
+  Mr Fig (suspicious, whisper): People always ask me that. Nobody likes the answer.
+SCENE: station, night
+  [Bea at center] [Bea holds box] [music spooky]
+  Narrator: It was light. It was warm. And it was knocking.
+  [sound knock]
+  [camera extreme Bea]
+  Bea (scared, whisper): There's something alive in here.
+  [Bea puts down]
+  [light gold] [sound sparkle]
+  Bea (laughing, laugh): Oh! Oh, that's my laugh! My old one! The really loud one!
+  [camera orbit Bea]
+  Narrator: She laughed until the pigeons left.
+  Bea (happy): I thought I just got quieter.
+SCENE: station, night
+  [Bea at left] [Mr Fig at right] [music sad]
+  Bea (happy): Thank you! Did you ever lose anything, Mr Fig?
+  [camera push Mr Fig]
+  Mr Fig (sad, sigh): Me? No. I was handed in.
+  Bea (sad, gasp): When?
+  Mr Fig (happy): I still have the ticket. Number four.
+  Mr Fig (calm, shrug): Forty years ago. Somebody will come.
+  [camera two Bea Mr Fig]
+  Bea (happy, handshake): Well. I found an old man. Is there a form for that?

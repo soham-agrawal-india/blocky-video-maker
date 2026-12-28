@@ -1,0 +1,44 @@
+# TITLE: The doctor said my shadow is sick
+# DESCRIPTION: Leo feels fine. His shadow does not. The doctor sends one of them to bed, and the other one goes to work. Original story. Animated by computer, with a computer voice. #shorts #funny #scarystory #animation #doctor
+# TAGS: shorts, funny, scarystory, animation, doctor, shadow story, hospital story, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Your Shadow Has a Cold
+MODE: blocky
+MUSIC: funny
+CAST:
+  Leo: man, side brown hair, yellow shirt, light skin, blue pants, voice=am_liam*1.02
+  Shade: man, side black hair, navy shirt, blue skin, navy pants, voice=am_liam*0.86
+  Yun: woman, bob black hair, white coat, glasses, tan skin, voice=af_nova*1.0
+SCENE: hospital, day
+  [Leo at bedside] [Yun at right]
+  Yun (serious, read): Good news. You are perfectly healthy.
+  Leo (happy, cheer): Great! Can I go?
+  Yun (worried, shake): You can. Your shadow can't.
+  [camera close Leo]
+  Leo (confused, lookdown): Excuse me?
+  Yun (serious, point): Look at him. He's grey.
+  [sound boom]
+  Leo (laughing): He's a shadow!
+  Yun (suspicious): He should be black.
+  Yun (serious, countfingers): No running, no puppets on the wall, and no direct sun.
+SCENE: hospital, spooky night
+  [Leo at left] [music spooky]
+  Narrator: So the shadow had to stay in bed. And Leo had to stay with him, because of how feet work.
+  [Leo yawn]
+  [Shade appears on right smoke]
+  [camera reveal Shade]
+  Shade (sleepy, stretch): Forty years. I have never once had a lie-down.
+  Leo (shocked, scream): You can talk!
+  Shade (angry, crossarms): You walk everywhere. In the sun. Do you know how fast I have to be at noon?
+  Leo (guilty): I never thought about it.
+  Shade (angry, point): And you never once held a door for me.
+  [camera ots Shade Leo]
+  Shade (smug): Let's swap. Just one day.
+SCENE: hospital, day
+  [Shade at left] [Yun at right] [music mystery]
+  Yun (happy, clap): You look much better, Leo!
+  Shade (evil, stretch): I feel like a new man.
+  Yun (confused, think): You look taller. And a little bit flat.
+  [camera low Shade]
+  Narrator: And down on the floor, something small and grey was waving with both arms.
+  Yun (confused, lookdown): Your shadow seems upset.
+  Shade (smug, wave): He'll get used to the floor.

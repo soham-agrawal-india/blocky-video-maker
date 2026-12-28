@@ -1,0 +1,46 @@
+# TITLE: The soup says the chef needs more salt
+# DESCRIPTION: Chef Marco tastes the soup. Then the soup tastes Chef Marco. The soup is not happy with the result. Original story. Animated by computer, with a computer voice. #shorts #cooking #chef #funny #animation
+# TAGS: shorts, cooking, chef, funny, animation, comedy, scary story, blocky animation, 3d animation, twist ending
+TITLE: The Soup Has Notes
+MODE: blocky
+MUSIC: funny
+CAST:
+  Marco: man, short black hair, white coat, chef white, moustache, tan skin, voice=am_puck*0.97
+  Soup: ghost, voice only, voice=bm_fable*0.88
+  Bea: woman, bob brown hair, black shirt, dark skin, voice=af_heart*1.04
+SCENE: kitchen, day
+  [Marco at stove] [Marco stir]
+  Marco (proud): Mm. It needs a little more salt.
+  Marco (dreamy, smell): Oh, I am a genius.
+  Soup: So do you.
+  [camera zoompunch Marco]
+  Marco (shocked, freeze): Who said that?
+  Soup: You put your finger in me. So I had a taste too.
+  Marco (disgusted): You tasted me?
+  Soup: A bit dry. Too much coffee. And a strong smell of panic.
+  Marco (furious): I am the chef! You are lunch!
+  Soup: We'll see.
+SCENE: kitchen, evening
+  [Marco at left] [Bea at right] [music tense]
+  Bea (worried): Marco, table four is waiting! Where's the soup?
+  Marco (scared, point): It's reviewing me!
+  Bea (laughing): Don't be silly. It's only soup.
+  Soup: Two stars.
+  [camera extreme Bea]
+  Bea (shocked, gasp): What did it say?
+  Marco (furious, stomp): Two stars? I trained in Paris!
+  Soup: You trained near Paris.
+  Marco (embarrassed, whisper): Nobody knows that.
+  Soup: The onions talk.
+SCENE: diner, night
+  [Marco at left] [Bea at right] [music funny]
+  Narrator: That night the soup went out to table four. The whole room went quiet.
+  Bea (hopeful): They love it! They're licking the bowls!
+  Marco (proud, bow): You see? Five stars!
+  [sound pop]
+  [music spooky]
+  Marco (confused, lookaround): Bea. Where is table four?
+  Marco (worried): There were six people there. One had a hat.
+  [camera push Bea]
+  Bea (scared): I only see bowls.
+  Soup: Now they had plenty of salt.

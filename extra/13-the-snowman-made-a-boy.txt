@@ -1,0 +1,45 @@
+# TITLE: I built a snowman. He built me.
+# DESCRIPTION: Pim builds a snowman on Friday. On Saturday the snowman has built something too, and it is wearing Pim's hat. Original story. Animated by computer, with a computer voice. #shorts #scarystory #snowman #animation #winter
+# TAGS: shorts, scarystory, snowman, animation, winter, snow story, creepy snowman, funny story, blocky animation, 3d animation, twist ending
+TITLE: The Snowman Made a Boy
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Pim: kid boy, short ginger hair, blue jacket, light skin, beanie red, scarf yellow, freckles
+  Snowy: kid boy, short white hair, white jacket, pale skin, beanie red, scarf yellow, white pants, voice=am_puck*1.3
+  Asta: woman, pony brown hair, purple coat, light skin, voice=af_heart*1.0
+SCENE: snowfield, evening
+  [Pim at frontleft]
+  Pim (proud, presentit): Finished! Best snowman ever. I even gave him a smile.
+  Asta (happy): Very good, Pim. Now come in, before you freeze.
+  Pim (happy, wave): Good night, snowman! Don't be lonely!
+  Narrator: The snowman thought about that all night. He was lonely. So he looked at the snow on the ground, and he had an idea.
+SCENE: snowfield, day
+  [Snowy at right] [Pim at left] [music mystery]
+  [Snowy freeze]
+  Narrator: In the morning there was a boy next to the snowman. A white one.
+  [camera close Pim]
+  Pim (shocked, gasp): That's my hat! That's my face!
+  [camera extreme Snowy]
+  Snowy (happy, wave): Hello! He made me! I'm Pim!
+  Pim (scared, backaway): No. I'm Pim.
+  Snowy (happy, proud): I was lonely, so he made me a me. I mean, a you.
+  Snowy (confused, headscratch): Are you sure? You look a bit pink.
+  [camera two Pim Snowy]
+  Pim (angry, stomp): Because I'm warm!
+  Narrator: The two boys looked at each other for a long time. Only one of them was breathing.
+  Snowy (scared, whisper): Warm? Oh, that's terrible. Does it hurt?
+  Pim (confused): No! It's lovely. There is soup, and a blanket.
+  Snowy (dreamy, think): Soup. What a beautiful word.
+SCENE: snowfield, evening
+  [Snowy at left] [Asta at right] [music sad]
+  [camera medium Asta]
+  Asta (happy, wave): Pim! Hot soup!
+  Snowy (excited, jump): Coming!
+  [Snowy runs to center]
+  Narrator: She took his hand. It was very cold. But it had been a cold day.
+  Asta (confused): You're freezing! Straight to the fire with you.
+  Snowy (happy): What's a fire?
+  [Pim appears on left]
+  [camera zoompunch Pim]
+  Pim (panic, run_scared): Mum! Not the soup! He'll melt!

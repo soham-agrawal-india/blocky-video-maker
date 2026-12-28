@@ -1,0 +1,49 @@
+# TITLE: The tooth fairy wants her money back
+# DESCRIPTION: It's midnight, and the tooth fairy has a receipt. The tooth under Nell's pillow was not hers. So who is missing one? Original story. Animated by computer, with a computer voice. #shorts #funny #scarystory #animation #toothfairy
+# TAGS: shorts, funny, scarystory, animation, toothfairy, tooth fairy, monster under the bed, bedtime story, blocky animation, 3d animation, twist ending
+TITLE: Tooth Refund
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Nell: kid girl, long ginger hair, blue top, light skin, freckles
+  Fairy: small woman, buns white hair, pink dress, glasses, light skin, cape gold, voice=bf_isabella*1.12
+  Gorb: monster, dark green, voice=am_onyx*0.74
+SCENE: bedroom, night
+  [Nell at bedside] [Nell yawns]
+  [Fairy appears on right smoke]
+  Fairy (angry, hips): Wake up. There has been a mistake. I want my coin back.
+  Nell (scared, gasp): Are you the tooth fairy?
+  [Fairy holds paper]
+  Fairy (serious, read): Tooth number nine million and six. Too long. Too yellow. And it bit my assistant.
+  [camera two Nell Fairy]
+  Nell (embarrassed, shrug): I found it. Under the bed.
+  Fairy (shocked, gasp): You found it? This is a business!
+  Fairy (suspicious): Then whose tooth is it?
+  [camera close Nell]
+  Nell (happy): There was one bed, and one tooth. I did not think any further.
+SCENE: bedroom, spooky night
+  [Nell at left] [Fairy at right] [music spooky]
+  [sound knock]
+  Narrator: Something moved under the bed. Then it said, very politely, ow.
+  [Gorb appears on center smoke]
+  [camera low Gorb]
+  Gorb (sad, wave): Hello. Ith mine.
+  Nell (scared, scream): There's a monster under my bed!
+  Gorb (sad): I wath going to thcare you. But I look thilly now.
+  Nell (confused): You don't look very scary.
+  Gorb (sad, sigh): Thee? That'th what I mean.
+  [camera close Fairy]
+  Fairy (worried): Oh, you poor thing. Your very first one?
+  [camera extreme Gorb]
+  Gorb (crying, nod): I'm only four hundred.
+  Nell (happy): It's all right. Mine wobbled for a month.
+SCENE: bedroom, night
+  [Nell at left] [Gorb at center] [Fairy at right] [music warm]
+  Fairy (happy, presentit): Then the coin is yours, my dear.
+  Gorb (excited, bounce): I'm rich! What do people buy with a coin?
+  Fairy (serious): Spend it wisely.
+  [camera close Nell]
+  Nell (happy, think): I'd buy a toothbrush.
+  [music funny]
+  [camera push Gorb]
+  Gorb (mischief): I'd like to buy the bed.

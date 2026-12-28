@@ -1,0 +1,42 @@
+# TITLE: A ghost keeps correcting my ghost story
+# DESCRIPTION: Finn tells a scary story at the campfire. Then the ghost from the story sits down and says he has got it all wrong. Original story. Animated by computer, with a computer voice. #shorts #ghost #campfire #scarystory #funny
+# TAGS: shorts, ghost, campfire, scary story, funny, animation, forest, blocky animation, 3d animation, twist ending
+TITLE: That Is Not How It Went
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Finn: man, spiky blond hair, red hoodie, light skin, voice=am_liam*1.04
+  Lila: woman, pony black hair, yellow jacket, dark skin, voice=af_sarah*1.05
+  Agnes: ghost, voice=bf_isabella*0.96
+SCENE: forest, night
+  [Finn at left] [Lila at right] [Finn holds flashlight]
+  Finn (evil, whisper): And then the headless lady screamed, and she ate all nine children!
+  Agnes: I did not!
+  [camera zoompunch Finn]
+  Finn (shocked): Lila, was that you?
+  Lila (scared, shake): No.
+  Lila (scared, whisper): I thought it was you.
+  [Agnes appears on center smoke]
+  Agnes (angry, hips): It was two children. And I gave them soup.
+  Finn (scared, scream): It's the headless lady!
+  Agnes (furious, pointself): Do I look headless to you?
+SCENE: forest, spooky night
+  [Finn at left] [Lila at right] [Agnes at center] [music funny]
+  Lila (confused): So what really happened?
+  Agnes (calm): It was raining. They were lost. I made soup. They went home.
+  Finn (bored, shrug): That's not very scary.
+  Agnes (sad, sigh): I know. Every year somebody adds a bit. Last year I had claws.
+  Finn (guilty): That was me. Sorry.
+  [camera close Lila]
+  Lila (happy): Then tell it yourself! Tell it the right way!
+  Agnes (embarrassed): Oh. Nobody's ever asked. All right.
+SCENE: forest, spooky night
+  [Finn at left] [Lila at right] [Agnes at center] [music mystery]
+  Agnes (happy): Once there were two children in the rain. And I opened my door, and I said, come in.
+  Lila (happy): That's nice.
+  Finn (sleepy, yawn): Is there a scary bit?
+  [music tense]
+  Agnes (serious): And they said, thank you. But who is that standing behind you?
+  Finn (scared, lookaround): And who was it?
+  [camera extreme Agnes]
+  Agnes (scared, whisper): I don't know. I never tell that part.

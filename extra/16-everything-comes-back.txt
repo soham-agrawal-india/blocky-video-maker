@@ -1,0 +1,47 @@
+# TITLE: The magician finally learned where things go
+# DESCRIPTION: The Great Zoltan made things vanish for thirty years. Tonight, in the middle of the show, all of it comes back, and it is cross. Original story. Animated by computer, with a computer voice. #shorts #magic #funny #animation #scarystory
+# TAGS: shorts, magic, funny, animation, scarystory, magician, magic show, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Everything Comes Back
+MODE: blocky
+MUSIC: epic
+CAST:
+  Zoltan: man, side black hair, purple suit, moustache, tophat black, light skin, white gloves, voice=bm_george*0.98
+  Tilly: woman, long blond hair, gold dress, light skin, voice=af_sarah*1.05
+  Rabbit: small monster, white, voice=am_onyx*1.25
+SCENE: stage, night
+  [Zoltan at center] [Zoltan holds wand]
+  Zoltan (proud, openarms): For thirty years I have made things vanish! And tonight, the biggest trick of all!
+  [light flash]
+  Narrator: He waved the wand. Nothing vanished. Something came back.
+  [Rabbit appears on left smoke]
+  [camera zoompunch Rabbit]
+  Rabbit (furious, stomp): Nineteen ninety-eight!
+  Zoltan (shocked, gasp): Mister Fluff?
+  Rabbit (angry, point): You said abracadabra. You never said goodbye.
+  Zoltan (scared): But that was only a trick!
+  Rabbit (furious): It was a Tuesday! I had plans!
+  [music tense]
+  Zoltan (worried): Where did you go?
+  Rabbit (sad): Where do you think? Backstage. It's all backstage. The doves run a hotel.
+SCENE: stage, night
+  [Zoltan at center] [Rabbit at left] [music spooky]
+  [sound knock]
+  [Tilly appears on right smoke]
+  [camera wide Tilly]
+  Tilly (angry, hips): I climbed into your box in two thousand and four, Zoltan. You went for lunch.
+  Zoltan (guilty, beg): Tilly! I can explain!
+  Tilly (evil): No need. We've been practising.
+  Tilly (smug): You learn a lot of tricks in twenty years.
+  Rabbit (evil, bounce): We only need a volunteer.
+  [camera push Zoltan]
+  Zoltan (scared, backaway): Now, now. Let's not be hasty.
+  [Tilly holds wand]
+  Tilly (happy, twirlfinger): Watch closely!
+  [light flash] [Zoltan vanishes]
+SCENE: stage, night
+  [Tilly at center] [Rabbit at left] [music happy]
+  [light confetti]
+  Tilly (happy, bow): Thank you! You've been wonderful!
+  [camera close Rabbit]
+  Rabbit (smug): Should we bring him back?
+  Tilly (happy, shrug): In thirty years.

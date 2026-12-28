@@ -1,0 +1,41 @@
+# TITLE: My sandcastle has a tiny angry king
+# DESCRIPTION: Remy finishes a sandcastle, and somebody very small shouts from it. The tide is coming, and the king remembers last summer. Original story. Animated by computer, with a computer voice. #shorts #funny #beach #animation #story
+# TAGS: shorts, funny, beach, animation, story, sandcastle, tiny king, summer story, blocky animation, 3d animation, twist ending
+TITLE: The King of the Sandcastle
+MODE: blocky
+MUSIC: happy
+CAST:
+  Remy: kid girl, bob brown hair, teal top, yellow shorts, light skin, cap red
+  Grain: tiny toy boy, short brown hair, gold robe, crown gold, tan skin, scale=.42, voice=am_fenrir*1.38
+SCENE: beach, day
+  [Remy at left] [Grain at right]
+  Grain (furious, stomp): Giant! Yes, you! With the bucket!
+  [camera low Remy]
+  Remy (shocked, lookdown): Are you talking to me?
+  Grain (proud, hips): I am the king of this castle. And you have put a feather in my bedroom.
+  Remy (laughing, clap): I only finished it a minute ago!
+  Remy (happy): Sorry! It was supposed to be a flag.
+  Grain (angry, point): And we moved in a minute ago! There are four hundred of us!
+  Grain (proud): There is already a bakery.
+SCENE: beach, evening
+  [Remy at left] [Grain at right] [music tense]
+  Narrator: Then the first wave touched the wall. The king went very pale.
+  Grain (scared, whisper): The big wet one. It came last summer too.
+  Remy (worried, kneel): What happened last summer?
+  Grain (sad): A boy built us a palace. Then he said, watch this. And he jumped.
+  [camera extreme Remy]
+  Remy (guilty, gasp): That was my brother.
+  [camera close Grain]
+  Grain (serious): We have a statue of his foot.
+  Remy (sad): I'm so sorry. How big is it?
+  Grain (sad, sigh): It is taller than our church.
+SCENE: beach, night
+  [Remy at center] [Grain at right] [music action]
+  [Remy digs]
+  Narrator: So she dug. She dug a wall, and a ditch, and a road up to the dry sand. And four hundred tiny people walked home.
+  [music warm]
+  [Remy walks to left]
+  Grain (proud, bow): You have saved the kingdom, giant. We shall build you a statue.
+  Remy (happy): Of my face?
+  [camera push Grain]
+  Grain (serious, shake): Of your bucket. It was the bucket that did the work.

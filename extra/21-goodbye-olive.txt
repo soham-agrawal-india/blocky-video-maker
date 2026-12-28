@@ -1,0 +1,45 @@
+# TITLE: Someone ordered a cake that says goodbye to me
+# DESCRIPTION: Olive bakes at night, alone. Tonight's order is one big cake with two words on it, and one of them is her name. Original story. Animated by computer, with a computer voice. #shorts #scarystory #bakery #animation #mystery
+# TAGS: shorts, scarystory, bakery, animation, mystery, cake story, baker, spooky story, blocky animation, 3d animation, twist ending
+TITLE: Goodbye Olive
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Olive: woman, curly brown hair, pink top, white apron, chef white, dark skin, voice=af_sarah*1.0
+  Client: big old man, black suit, pale skin, bald, voice=bm_fable*0.8
+  Pip: kid boy, short red hair, yellow top, white apron, light skin, freckles
+SCENE: bakery, night
+  [Olive at center] [Olive holds paper]
+  Olive (sleepy): Last order of the night. One big cake. And it should say, goodbye Olive.
+  [sound clock]
+  [camera extreme Olive]
+  Olive (scared): My name is Olive.
+  Olive (worried): There's no other Olive in this town.
+  [sound knock]
+  Narrator: It was three in the morning, and somebody was at the door.
+SCENE: bakery, spooky night
+  [Client at right] [Olive at left] [music tense]
+  Client (serious): Is it ready?
+  Olive (worried, backaway): Nearly. Who is Olive?
+  Client (calm): Someone who works too much. Every night, for thirty years. Tonight it ends.
+  [camera extreme Olive]
+  Olive (panic, whisper): Ends?
+  Olive (scared, beg): Couldn't it be next week? I have forty rolls in the oven!
+  Client (serious, nod): At dawn. Everybody will be there.
+  [camera low Client]
+  Client (evil): There will be candles.
+SCENE: bakery, day
+  [Client at right] [Olive at center] [Pip at left] [music happy]
+  Narrator: At dawn she closed her eyes. And then the lights came on.
+  [light confetti]
+  Pip (excited, cheer): Surprise! Happy retirement!
+  Olive (shocked, gasp): Retirement? I thought you were death!
+  Client (sad, sulk): I'm from the pension office.
+  Client (sad, sigh): People always run away. Nobody ever offers me cake.
+  [camera close Olive]
+  Olive (laughing, laugh): Oh, thank goodness! Stay for cake!
+  [music spooky]
+  [camera push Client]
+  Client (smug): I can't. I have one more order to pick up.
+  Pip (confused, read): It says, goodbye Pip.
+  Pip (worried): But I only started on Monday!

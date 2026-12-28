@@ -1,0 +1,41 @@
+# TITLE: The sea has gone out and left a note
+# DESCRIPTION: Milo goes to the beach for a swim. The sea is not there. There is only a note, and it says when it will be back. Original story. Animated by computer, with a computer voice. #shorts #funny #beach #scarystory #animation
+# TAGS: shorts, funny, beach, scary story, animation, ocean, comedy, blocky animation, 3d animation, twist ending
+TITLE: Back at Six
+MODE: blocky
+MUSIC: funny
+CAST:
+  Milo: man, curly blond hair, orange shirt, blue pants, tan skin, voice=am_liam*1.04
+  Greta: old woman, bun, grey hair, purple coat, glasses, light skin, voice=bf_isabella*0.94
+SCENE: beach, day
+  [Milo at center] [Milo holds letter]
+  Milo (confused, read): Gone out. Back at six. Signed, the sea.
+  [Greta enters from right]
+  Greta (calm): Oh dear. It hasn't done that since I was a girl.
+  Milo (shocked): The sea can just leave?
+  Greta (serious, nod): It gets one evening off every sixty years.
+  [camera close Milo]
+  Milo (worried): And where does it go?
+  Greta (happy, shrug): Where would you go, if you'd been at the seaside all your life?
+  Milo (confused, think): Somewhere with no sand.
+  Greta (happy, nod): Clever boy.
+SCENE: beach, evening
+  [Milo at left] [Greta at right] [music mystery]
+  Narrator: Six o'clock came. The sea did not.
+  Milo (worried, lookaround): It's late.
+  Milo (sad): There's a very confused fish over there.
+  Greta (worried): It is never late. The moon would be furious.
+  [sound knock]
+  Milo (scared, listen): What's that dripping?
+  [camera low Greta]
+  Greta (scared, whisper): Whatever you do, don't ask if it had a nice time.
+SCENE: street, night
+  [Milo at left] [Greta at right] [music spooky]
+  Narrator: They found it in the town. It was standing outside the swimming pool.
+  Milo (scared, whisper): What is it doing?
+  Greta (sad): Looking at the slides.
+  Greta (sad, sigh): Everybody has always jumped into the sea. The sea never got to jump into anything.
+  Milo (hopeful, wave): Um. Excuse me? It's gone six.
+  [light shake] [sound boom]
+  [camera extreme Greta]
+  Greta (panic): Oh no. It's bought a ticket.

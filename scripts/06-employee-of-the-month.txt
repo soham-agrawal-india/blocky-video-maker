@@ -1,0 +1,42 @@
+# TITLE: He has been employee of the month for 100 years
+# DESCRIPTION: Zoe starts a new job in a small shop. The same man is on every photo on the wall. He is very happy to meet her. Original story. Animated by computer, with a computer voice. #shorts #scarystory #job #shop #animation
+# TAGS: shorts, scary story, job, shop, animation, funny, mystery, blocky animation, 3d animation, twist ending
+TITLE: Employee of the Month
+MODE: blocky
+MUSIC: funny
+CAST:
+  Zoe: woman, pony brown hair, yellow shirt, dark skin, voice=af_sarah*1.04
+  Walter: man, side black hair, white shirt, tie red, pale skin, moustache, voice=bm_lewis*1.0
+SCENE: shop, night
+  [Zoe at left] [Walter at counter]
+  Zoe (confused, point): That's you. On every photo. Since nineteen twenty-six.
+  Walter (proud, bow): Employee of the month. One thousand two hundred times.
+  Zoe (laughing): How old are you?
+  Walter (happy, shrug): I don't know. I haven't had a day off to check.
+  [camera close Zoe]
+  Zoe (worried): Why don't you just go home?
+  Walter (sad, sigh): Rule nine. The employee of the month has to come in next month.
+SCENE: shop, spooky night
+  [Zoe at left] [Walter at right] [music mystery]
+  Zoe (hopeful, think): So let somebody else win it!
+  Walter (sad): I tried. I was late. I was rude. I put soup in the ice cream.
+  Zoe (shocked): And you still won?
+  [camera close Walter]
+  Walter (crying): There was nobody else here!
+  [camera low Zoe]
+  Narrator: So Zoe worked. She smiled. She swept. She stacked nine hundred tins into a castle.
+  [Zoe sweep]
+SCENE: shop, day
+  [Zoe at left] [Walter at right] [music happy]
+  [light confetti]
+  Walter (excited, cheer): You did it! It's your face on the wall! I'm free!
+  Zoe (happy, cheer): Go! Go and see the sea!
+  Walter (happy, wave): I hear it's lovely! I hear it's big!
+  [Walter leaves]
+  [music spooky]
+  Narrator: The door closed. And Zoe read rule nine again.
+  [camera extreme Zoe]
+  Zoe (scared, whisper): Oh no.
+  [sound bell]
+  [camera close Zoe]
+  Zoe (evil): Hello there! Are you looking for a job?

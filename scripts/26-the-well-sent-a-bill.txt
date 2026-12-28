@@ -1,0 +1,41 @@
+# TITLE: The wishing well has sent me a bill
+# DESCRIPTION: Cora threw one coin in a well when she was seven. Now the well is at her door, and it has kept a list. Original story. Animated by computer, with a computer voice. #shorts #wish #magic #funny #animation
+# TAGS: shorts, wish, magic, funny, animation, scary story, comedy, blocky animation, 3d animation, twist ending
+TITLE: The Well Wants Paying
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Cora: woman, curly black hair, red dress, dark skin, voice=af_heart*1.02
+  Clark: man, side brown hair, black suit, tie blue, pale skin, glasses, voice=am_echo*0.98
+SCENE: livingroom, day
+  [Cora at left]
+  [sound knock]
+  [Clark enters from door] [Clark holds paper]
+  Clark (serious): Cora Bell? I'm from the wishing well. You owe us eleven thousand pounds.
+  Cora (shocked): I threw in one penny! I was seven!
+  Clark (serious, nod): Yes. And you asked for a horse, a sister, and to fly.
+  [camera close Cora]
+  Cora (angry, crossarms): I never got a horse!
+  Clark (calm, read): It was delivered. You called it Neil.
+  Cora (shocked): Neil was a dog!
+  Clark (embarrassed): He was a very small horse.
+SCENE: livingroom, evening
+  [Cora at left] [Clark at right] [music tense]
+  Cora (worried): And my sister? Was that you too?
+  Clark (serious): One sister. Slightly bossy. That was the only one in stock.
+  Cora (panic): Can I give anything back?
+  Clark (suspicious, think): You could return the sister.
+  [camera extreme Cora]
+  Cora (furious, stomp): Never. I'll pay. I'll pay for all of it.
+  Narrator: So she sold the car. She sold the piano. She paid every single penny.
+SCENE: street, night
+  [Cora at left] [Clark at right] [music warm]
+  Clark (happy, handshake): Thank you. Your account is closed.
+  Cora (calm, sigh): Good. Goodbye.
+  Clark (confused, read): Oh. Wait. There's one we never delivered. To fly.
+  Cora (happy, laugh): Keep it. I was seven.
+  [music spooky]
+  Clark (worried): I'm afraid it's already on the way.
+  [sound whoosh] [light wind]
+  [camera low Cora]
+  Cora (panic, lookdown): Clark? Clark! Why is the ground getting smaller?

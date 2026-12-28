@@ -1,0 +1,46 @@
+# TITLE: This ghost is stuck on the roof
+# DESCRIPTION: Dev finds a ghost on the roof holding on to a chimney. It has been up there since 1911, and it does not want to talk about the stairs. Original story. Animated by computer, with a computer voice. #shorts #ghost #funny #animation #scarystory
+# TAGS: shorts, ghost, funny, animation, scarystory, ghost story, rooftop, spooky story, blocky animation, 3d animation, twist ending
+TITLE: A Ghost Afraid of Heights
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Dev: man, curly black hair, grey hoodie, brown skin, voice=am_liam*1.05
+  Percy: ghost, voice=bm_fable*1.02
+SCENE: rooftop, night
+  [Dev at left] [Percy at right]
+  Percy (panic, scream): Don't look down! Whatever you do, don't look down!
+  Dev (scared, jump): Ah! You're a ghost!
+  Percy (scared, shiver): I'm a ghost on a roof! It's six floors!
+  Dev (confused, headscratch): But you can float.
+  [camera extreme Percy]
+  Percy (panic): Over what? Over six floors?
+  [music funny]
+  Dev (happy, crouch): How long have you been up here?
+  Percy (sad, sigh): Since nineteen eleven. I came up to look at a comet.
+  Dev (happy): Was it nice?
+  Percy (scared): I don't know! I had my eyes closed!
+SCENE: rooftop, night
+  [Dev at left] [Percy at right] [music mystery]
+  Dev (happy, point): There's a door right there. We can take the stairs.
+  [camera zoompunch Percy]
+  Percy (scared): Not the stairs.
+  Dev (confused): Why not?
+  Percy (embarrassed): How do you think I became a ghost?
+  [pause 0.4]
+  Narrator: So Dev thought about it. And he held out his hand.
+  [camera two Dev Percy]
+  Dev (calm, reach): Close your eyes. I'll walk. You float.
+  Percy (scared, whisper): Is it still six floors?
+  Dev (happy): Only for a minute.
+SCENE: street, night
+  [Dev at left] [Percy at right] [music warm]
+  Percy (happy, dance): Ground! Oh, lovely flat ground! Thank you, thank you!
+  Dev (happy, wave): No problem. Good night, Percy.
+  [Percy looks at camera]
+  Percy (confused): Wait. How did we get past the locked door downstairs?
+  [camera push Dev]
+  Dev (confused, think): We just went through it.
+  [music spooky]
+  [camera extreme Dev]
+  Dev (scared, lookdown): We just went through it.

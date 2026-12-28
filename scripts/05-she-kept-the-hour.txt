@@ -1,0 +1,43 @@
+# TITLE: I know who takes the missing hour
+# DESCRIPTION: Every spring the clocks lose one hour. Tonight somebody has come to give it back, with something extra in it. Original story. Animated by computer, with a computer voice. #shorts #clock #time #scarystory #animation
+# TAGS: shorts, clock, time, scary story, animation, mystery, funny, blocky animation, 3d animation, twist ending
+TITLE: She Kept the Hour
+MODE: blocky
+MUSIC: spooky
+CAST:
+  Ben: man, side brown hair, green jumper, light skin, glasses, voice=am_michael*1.05
+  Hours: old woman, bun, white hair, black coat, pale skin, voice=bf_isabella*0.88
+SCENE: livingroom, night
+  [Ben at left]
+  [sound knock]
+  Hours: Good evening. I've come to collect your hour.
+  [Hours enters from door]
+  Ben (confused): My what?
+  Hours (calm, bow): The clocks change tonight. Every house gives me one hour. Did you think it just vanished?
+  Ben (happy, shrug): Honestly? Yes.
+  Hours (smug): Everybody does.
+  [camera close Ben]
+  Ben (suspicious): What do you do with them all?
+  Hours (dreamy): I look after them. And in autumn, I bring them back.
+SCENE: livingroom, evening
+  [Ben at left] [Hours at right] [Hours holds box] [music mystery]
+  Narrator: In autumn she came back, with a small box.
+  Hours (guilty): Here it is. I'm sorry. It isn't quite empty.
+  Ben (worried): What do you mean, not empty?
+  Hours (embarrassed, whisper): Somebody has been living in it.
+  [sound creak]
+  [camera zoompunch Ben]
+  Ben (scared, backaway): In my hour?
+  Hours (calm, nod): Since April. He has put up some shelves.
+  Hours (happy): He's very quiet. He only needs two until three in the morning.
+SCENE: bedroom, spooky night
+  [Ben at left] [music spooky]
+  Narrator: That night Ben woke up at two o'clock exactly.
+  [sound creak]
+  Ben (scared, whisper): Hello? Is somebody there?
+  Hours: He says hello. He says you snore.
+  Ben (embarrassed): Sorry.
+  Hours: He says it's all right. He sings.
+  Ben (shocked): You're still here?
+  [camera extreme Ben]
+  Hours: Oh, yes. I live in three until four.

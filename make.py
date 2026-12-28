@@ -53,7 +53,7 @@ def notes(r):
 
 def main():
     mode = sys.argv[1]; work = os.path.join(ROOT, "work"); os.makedirs(work, exist_ok=True); res = {"status": "", "left": 0}
-    if mode == "test": f = next(x for x in scripts() + ["../tests/" + y for y in scripts("tests")] if sys.argv[2].lower() in (os.path.basename(x)[:2], slug(os.path.basename(x))))
+    if mode == "test": f = next(x for x in scripts() + ["../tests/" + y for y in scripts("tests")] + ["../extra/" + y for y in scripts("extra")] if sys.argv[2].lower() in (os.path.basename(x)[:2], slug(os.path.basename(x))))
     else:
         f, n = pick(); res["left"] = n
         if not f: save(os.path.join(ROOT, "result.json"), {**res, "status": "empty"}); return print("no unused script is left")

@@ -1,0 +1,49 @@
+# TITLE: This hotel had twelve doors yesterday
+# DESCRIPTION: Ines counts the doors at the Grand Hotel every night. Last night there were twelve. Tonight there are thirteen, and the new one is from another hotel. Original story. Animated by computer, with a computer voice. #shorts #scarystory #hotel #animation #mystery
+# TAGS: shorts, scarystory, hotel, animation, mystery, haunted hotel, creepy corridor, spooky story, blocky animation, 3d animation, twist ending
+TITLE: The Hungry Hotel
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Ines: woman, bob black hair, red uniform, tan skin, badge INES, voice=af_heart*1.0
+  Guest: man, short grey hair, green robe, light skin, moustache, voice=bm_george*1.0
+  Hotel: ghost, voice only, voice=am_onyx*0.6
+SCENE: corridor, night
+  [Ines at left]
+  Ines (serious, countfingers): Ten. Eleven. Twelve.
+  [pause 0.4]
+  [camera zoompunch Ines]
+  Ines (scared): Thirteen.
+  Narrator: There had been twelve doors yesterday.
+  Ines (worried, whisper): I vacuum this corridor. I would have noticed a door.
+  [sound creak]
+  [Guest enters from door]
+  Guest (confused, lookaround): Excuse me. Where is the sea?
+  Ines (confused, shrug): Sir, we're in the mountains.
+  [camera two Ines Guest]
+  Guest (worried): I went to bed at the Seaview Hotel.
+  Guest (confused): There were palm trees. There was a buffet.
+SCENE: corridor, spooky night
+  [Ines at left] [Guest at right] [music spooky]
+  Narrator: The floor shook. Somewhere behind the walls, something burped.
+  [light shake] [sound boom]
+  Hotel: Pardon me.
+  [camera extreme Ines]
+  Ines (shocked, gasp): You ate another hotel?
+  Hotel: It was a small one.
+  Guest (furious, stomp): My wife is in there!
+  Hotel: She's fine. She's asking for more towels.
+  Guest (angry): That does sound like her.
+  [camera low Guest]
+  [camera close Ines]
+  Ines (angry, point): You put it back! Right now!
+  Hotel: Can I keep the buffet?
+  Ines (furious): No!
+SCENE: corridor, day
+  [Ines at center] [music funny]
+  Narrator: It took all night. But in the morning there were twelve doors again.
+  Ines (sleepy, sweep): Good. And you will never do that again.
+  Hotel: Never.
+  [Ines holds paper]
+  [camera push Ines]
+  Ines (confused, read): Then why does this say, welcome to the Grand Hotel, and airport?

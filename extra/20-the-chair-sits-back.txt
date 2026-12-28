@@ -1,0 +1,48 @@
+# TITLE: The king's throne has finally had enough
+# DESCRIPTION: A throne has been sat on for four hundred years by eleven kings. Today it talks back, and it wants a turn. Original story. Animated by computer, with a computer voice. #shorts #funny #castle #animation #king
+# TAGS: shorts, funny, castle, animation, king, throne story, fairy tale, spooky story, blocky animation, 3d animation, twist ending
+TITLE: The Chair Sits Back
+MODE: blocky
+MUSIC: epic
+CAST:
+  King: big old man, balding, red robe, beard white, crown gold, light skin, voice=bm_lewis*0.9
+  Wick: teen boy, bob brown hair, blue top, tan skin, voice=am_puck*1.08
+  Throne: ghost, voice only, voice=am_onyx*0.75
+SCENE: castle, day
+  [King at throne] [Wick at frontleft] [King sits]
+  King (proud, stretch): Ah! There is nothing like a good sit.
+  Throne: Easy for you to say.
+  [camera zoompunch King]
+  King (shocked): Wick! Did you call me heavy?
+  Wick (scared, shake): No, sire! It was the furniture!
+  Throne: Four hundred years. Eleven kings. Not one of them ever wiped his feet.
+  [camera low King]
+  King (scared, jump): The throne can talk!
+  Throne: The throne can also count your biscuits.
+  King (embarrassed): Those were for guests.
+SCENE: castle, evening
+  [King at center] [Wick at left] [music tense]
+  Narrator: The king offered it gold. He offered it a cushion. The throne wanted only one thing.
+  Throne: I want to sit down.
+  King (confused, think): On what?
+  King (happy): We have a very nice bench!
+  Throne: On whoever is the king.
+  [light flicker]
+  [camera extreme King]
+  King (panic, pointself): On me?
+  [camera close Wick]
+  Wick (mischief, whisper): Sire. You could always stop being the king.
+  King (shocked): Stop being the king? Then who gets the hat?
+  Wick (happy): I could hold it for you. For a while.
+SCENE: castle, night
+  [Wick at throne] [King at frontright] [Wick sits] [music funny]
+  Narrator: So at midnight, the castle had a brand new king.
+  Wick (smug, stretch): You know, it really is very comfy.
+  King (happy, run_scared): Good luck, your majesty!
+  Throne: He runs fast for a man who sits so much.
+  [King runs to offright]
+  [camera push Wick]
+  Wick (happy): Now then. I'm not heavy, am I?
+  Throne: Not at all. Are you ready?
+  [light dark] [sound boom]
+  Wick (worried): Ready for what?

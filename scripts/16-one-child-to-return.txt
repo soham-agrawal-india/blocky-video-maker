@@ -1,0 +1,45 @@
+# TITLE: This teddy is returning his child
+# DESCRIPTION: A teddy bear walks into the toyshop with a receipt. He would like to return a boy. The boy is only slightly used. Original story. Animated by computer, with a computer voice. #shorts #teddybear #toys #funny #animation
+# TAGS: shorts, teddy bear, toys, funny, animation, comedy, cute, blocky animation, 3d animation, twist ending
+TITLE: One Child to Return
+MODE: blocky
+MUSIC: funny
+CAST:
+  Clerk: woman, bun, blonde hair, orange top, light skin, glasses, voice=af_heart*1.03
+  Bruno: monster, brown, voice=am_onyx*0.92
+  Max: kid boy, short black hair, blue shirt, tan skin
+SCENE: toyshop, day
+  [Clerk at left] [Bruno at right] [Bruno holds paper]
+  Bruno (serious): I would like to return a boy.
+  Clerk (confused): You want to return a toy.
+  Bruno (angry, shake): No. I am the toy. This is about the boy.
+  Bruno (serious): I have kept the receipt.
+  [Max appears on center pop]
+  [camera zoompunch Clerk]
+  Clerk (shocked): What's wrong with him?
+  Bruno (serious, countfingers): He dribbles. He threw me at a cat. And one ear has been in soup.
+  Max (guilty, sulk): It was only a small soup.
+  Bruno (sad): I smelled of leeks for a month.
+SCENE: toyshop, day
+  [Clerk at left] [Bruno at right] [Max at center] [music mystery]
+  Clerk (suspicious, read): Has he been used?
+  Bruno (serious): Six years. Every night.
+  Clerk (sad, shake): Then I can only offer you a swap. We've got one who doesn't hug.
+  [camera close Bruno]
+  Bruno (worried): Doesn't hug? At all?
+  Bruno (worried): Not even in a storm?
+  Clerk (serious): Very clean, though.
+  Bruno (sad, think): And who will check under the bed for this one?
+SCENE: toyshop, evening
+  [Clerk at left] [Bruno at right] [Max at center] [music warm]
+  Max (crying): I can check it myself. I'm big now.
+  [pause 0.4]
+  Bruno (crying): I've changed my mind. He's just broken in.
+  Clerk (happy): So you're keeping him?
+  Bruno (proud, nod): I'm keeping him.
+  Max (happy, cheer): Come on, Bruno! Let's go home!
+  Clerk (happy, wave): Aww. Goodbye!
+  [music spooky]
+  Bruno (worried, whisper): One more thing. I did check under the bed.
+  [camera extreme Bruno]
+  Bruno (scared): Do you also take back what I found there?

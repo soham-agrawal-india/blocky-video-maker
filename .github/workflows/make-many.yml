@@ -1,0 +1,66 @@
+name: Make many Shorts
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Name of the new Release (small letters and - only). Makes every script in the folder extra."
+        required: true
+      title:
+        description: "Title of the Release"
+        default: "More Shorts, ready to import"
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: make-many
+env:
+  TZ: Asia/Kolkata
+  GH_TOKEN: ${{ github.token }}
+  BIG: ${{ github.workspace }}/big
+  KOKORO: ${{ github.workspace }}/big/kokoro
+  CHROME: ${{ github.workspace }}/big/chrome-linux64/chrome
+  HF_HUB_OFFLINE: "1"
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs: { names: "${{ steps.l.outputs.names }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: l
+        run: python3 -c "from make import scripts,slug;import json;print('names='+json.dumps([slug(f) for f in scripts('extra')]))" >> "$GITHUB_OUTPUT"
+  make:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix: { name: "${{ fromJSON(needs.list.outputs.names) }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with: { path: big, key: "big-${{ hashFiles('setup.sh', 'voices.sha256') }}" }
+      - name: Get the tools ready
+        run: |
+          get() { sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-liberation unzip && pip install -q -r requirements.txt && bash setup.sh; }
+          get || { echo "trying once more"; sleep 60; get; }
+      - name: Make the Short
+        env: { NAME: "${{ matrix.name }}" }
+        run: python make.py test "$NAME"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: "look-${{ matrix.name }}", path: "out/*.jpg\nout/checks.json\nresult.json", retention-days: 5, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "files-${{ matrix.name }}", path: "out\nresult.json", retention-days: 3 }
+  publish:
+    needs: make
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          mkdir -p in; gh run download "$GITHUB_RUN_ID" -p 'files-*' -D in
+          python3 collect.py "$TAG" "$TITLE"
+        env: { TAG: "${{ inputs.tag }}", TITLE: "${{ inputs.title }}" }

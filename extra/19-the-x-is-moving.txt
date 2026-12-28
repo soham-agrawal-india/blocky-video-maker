@@ -1,0 +1,47 @@
+# TITLE: The X on the treasure map keeps moving
+# DESCRIPTION: Captain Rook has followed the map for nine years, and the X never stays still. Then the cabin boy turns around. Original story. Animated by computer, with a computer voice. #shorts #pirates #funny #animation #adventure
+# TAGS: shorts, pirates, funny, animation, adventure, treasure map, pirate story, mystery, blocky animation, 3d animation, twist ending
+TITLE: The X Is Moving
+MODE: blocky
+MUSIC: action
+CAST:
+  Rook: big man, long black hair, dark red coat, beard, beanie red, tan skin, voice=bm_george*0.86
+  Nim: small kid boy, short blond hair, white top, light skin, brown pants
+  Parrot: tiny creature, green, scale=.55, voice=am_puck*1.45
+SCENE: ship, day
+  [Rook at right] [Rook holds map] [Nim at left]
+  Rook (furious, stomp): Nine years! Nine years, and the X has moved again!
+  [Rook puts away]
+  Nim (confused, peek): Treasure doesn't move, captain.
+  Rook (angry): This one does. Yesterday it was in the kitchen!
+  [camera two Rook Nim]
+  Nim (worried): I was in the kitchen yesterday.
+  Rook (suspicious): Then you must have scared it away.
+  Nim (confused): The kitchen is the size of a barrel, captain.
+  Rook (angry): Then it was a very brave treasure!
+SCENE: ship, evening
+  [Nim at right] [Rook at left] [Parrot at back] [music mystery]
+  Narrator: That night they followed it on tiptoe. Past the ropes. Past the wheel.
+  [Rook holds map]
+  Rook (excited, whisper): It's close. It's on this ship. It's standing still.
+  Rook (confused, whisper): And it's breathing.
+  [Nim freeze]
+  [Rook puts away]
+  Parrot (excited, bounce): Turn around! Turn around!
+  Nim (scared, shiver): Why is everybody looking at me?
+  [camera push Rook]
+  Rook (shocked, gasp): Boy. What is that on your back?
+  Nim (embarrassed, shrug): A birthmark. My mother said never to show a pirate.
+SCENE: ship, night
+  [Rook at left] [Nim at right] [Parrot at back] [music tense]
+  Rook (angry, shake): Nine years at sea! And the treasure washes my socks!
+  Nim (scared, beg): Please don't dig!
+  [camera close Rook]
+  Rook (sad, sigh): Who drew this map?
+  [camera extreme Nim]
+  Nim (sad): My mother. So somebody would always come and find me.
+  Rook (sad): Nobody ever drew a map to me.
+  [music warm]
+  [camera two Rook Nim]
+  Rook (crying, cry): I've got something in my eye.
+  Parrot (smug): It's the good one, too.

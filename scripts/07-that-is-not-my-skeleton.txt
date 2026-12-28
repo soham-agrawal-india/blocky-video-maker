@@ -1,0 +1,42 @@
+# TITLE: The doctor says this is not my skeleton
+# DESCRIPTION: Sam goes to hospital with a sore arm. The X-ray shows a perfectly good skeleton. It just belongs to somebody else. Original story. Animated by computer, with a computer voice. #shorts #skeleton #doctor #funny #scarystory
+# TAGS: shorts, skeleton, doctor, funny, scary story, animation, hospital, blocky animation, 3d animation, twist ending
+TITLE: That Is Not My Skeleton
+MODE: blocky
+MUSIC: funny
+CAST:
+  Sam: man, spiky brown hair, red shirt, tan skin, voice=am_puck*1.02
+  Doctor: woman, bob black hair, white coat, glasses, brown skin, voice=af_heart*1.0
+  Bones: man, bald, white shirt, white pants, pale skin, voice=bm_fable*0.95
+SCENE: hospital, day
+  [Sam at bedside] [Doctor at right] [Doctor holds paper]
+  Doctor (serious, read): Your arm is fine. But this isn't your skeleton.
+  Sam (laughing): Whose is it, then?
+  Doctor (confused): A man called Kenneth. He's one metre ninety.
+  [camera close Sam]
+  Sam (worried, lookdown): I'm one metre sixty!
+  Doctor (serious, nod): Yes. He must be very uncomfortable.
+  Sam (shocked): He must be very folded!
+  [sound creak]
+  Bones: I am, actually.
+  [camera zoompunch Sam]
+  Sam (panic, freeze): My knee just talked.
+SCENE: hospital, night
+  [Sam at left] [Doctor at right] [music mystery]
+  Bones: I have been folded up for thirty years. And you never, ever stretch.
+  Sam (guilty): I'm so sorry, Kenneth.
+  Doctor (confused, think): So where is Sam's own skeleton?
+  Bones: We swapped coats at a party. I'm afraid we swapped a bit too much.
+  Sam (scared): Then he's walking around with mine!
+  [camera low Doctor]
+  Doctor (shocked, point): Sam. Look at the door.
+SCENE: hospital, spooky night
+  [Sam at left] [Doctor at center] [Bones appears on right smoke] [music spooky]
+  Narrator: And there stood the rest of Kenneth. He was extremely floppy.
+  Bones (sad, beg): Please can I have it back? I can't open jars.
+  Sam (hopeful): Of course! Doctor, can you swap us?
+  Bones (happy): And do try some milk. For whoever comes next.
+  Doctor (happy, clap): Easy! It takes five minutes.
+  Sam (happy): Great! And will it hurt?
+  [camera extreme Doctor]
+  Doctor (mischief): I don't know. I'm not really a doctor. I just swapped coats at a party.

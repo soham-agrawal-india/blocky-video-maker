@@ -1,0 +1,44 @@
+# TITLE: A small cloud came in to buy an umbrella
+# DESCRIPTION: A little cloud walks into the shop and asks for an umbrella. It says there is something up there bigger than rain. Original story. Animated by computer, with a computer voice. #shorts #weather #cloud #funny #animation
+# TAGS: shorts, weather, cloud, funny, animation, scary story, shop, blocky animation, 3d animation, twist ending
+TITLE: A Cloud Walks In
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Otto: old man, balding, grey hair, brown coat, glasses, light skin, voice=bm_lewis*0.98
+  Puff: ghost, kid, voice=af_bella*1.18
+SCENE: toyshop, day
+  [Otto at left]
+  [sound bell]
+  [Puff enters from right]
+  Puff (worried): One umbrella, please. The strongest you've got.
+  Otto (confused): But you're a cloud. You are the rain.
+  Puff (scared, shiver): It isn't for rain.
+  [camera close Otto]
+  Otto (laughing): Then what's it for? Birds?
+  Puff (serious, shake): For what's above us.
+  [sound thud] [light shake]
+  Otto (worried, lookup): What was that?
+SCENE: toyshop, evening
+  [Otto at left] [Puff at right] [music tense]
+  Puff (scared, whisper): Did you never wonder why clouds are always moving?
+  Otto (confused, think): The wind?
+  Puff (scared): That's what we tell people.
+  Otto (scared): So what are you running from?
+  Puff (worried): It's very big. It's very tidy. And it hates anything fluffy.
+  [camera low Otto]
+  Otto (serious, nod): I see. Wait here.
+  Narrator: He came back with his grandmother's umbrella. It was black, and as big as a tent.
+SCENE: street, night
+  [Otto at left] [Puff at right] [music warm]
+  Otto (happy): No charge. Hold on tight.
+  Puff (happy, bounce): Thank you! Nobody's ever been kind to me. They mostly just go indoors.
+  Otto (sad): Will you be all right up there?
+  Puff (happy, wave): I will now!
+  [Puff vanishes]
+  Narrator: The next morning, there was not one cloud in the whole sky.
+  [music spooky]
+  Otto (scared, lookup): Oh no. Little Puff.
+  [sound knock]
+  [camera extreme Otto]
+  Puff: Otto? There are nine hundred of us. Do you have any more umbrellas?

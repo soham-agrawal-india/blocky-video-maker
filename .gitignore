@@ -8,3 +8,5 @@ venv/
 vendor/sfx/
 __pycache__/
 .DS_Store
+in/
+many.md

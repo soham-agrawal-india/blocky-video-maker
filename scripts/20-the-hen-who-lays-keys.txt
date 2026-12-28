@@ -1,0 +1,48 @@
+# TITLE: My hen lays keys instead of eggs
+# DESCRIPTION: Every morning Dot finds a small key under the hen. None of them fit anything on the farm. Then the last one does. Original story. Animated by computer, with a computer voice. #shorts #chicken #farm #funny #animation
+# TAGS: shorts, chicken, farm, funny, animation, mystery, scary story, blocky animation, 3d animation, twist ending
+TITLE: The Hen Who Lays Keys
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Edie: old woman, bun, white hair, blue dress, light skin, glasses, voice=bf_isabella*0.98
+  Hal: man, short ginger hair, green shirt, light skin, freckles, voice=am_fenrir*1.04
+  Hen: monster, white, voice=af_bella*1.15
+SCENE: farm, day
+  [Edie at left] [Hal at right] [Hen at back]
+  [Edie holds key]
+  Edie (angry, holdup): Hal, you sold me a broken hen. She lays keys.
+  Hal (confused): Do you mean eggs?
+  Edie (serious, shake): I have tried to boil one, Hal.
+  Hal (confused): And what was it like?
+  Edie (angry): Crunchy.
+  [camera close Hal]
+  Hal (laughing): What do they open?
+  Edie (angry, sigh): Nothing! I've tried the barn, the tractor, and the vicar's bicycle.
+  Hen (embarrassed): Sorry.
+  [camera zoompunch Edie]
+  Edie (shocked): And she talks!
+  Hal (guilty, backaway): I did say she was special.
+SCENE: farm, evening
+  [Edie at left] [Hen at right] [music mystery]
+  Edie (suspicious, hips): What are they for, hen?
+  Hen (worried): I can't tell you. I'm only the lock's assistant.
+  Edie (confused): What lock?
+  Hen (scared, lookdown): You're standing on it.
+  Edie (confused): This is a turnip field.
+  [camera low Edie]
+  [sound creak] [light shake]
+  Edie (shocked, lookdown): There's a door in my field.
+  Narrator: It had three hundred little keyholes. And Edie had two hundred and ninety-nine keys.
+SCENE: farm, spooky night
+  [Edie at left] [Hen at right] [music tense]
+  Edie (excited, beg): One more! Just one more!
+  Hen (scared, shake): I've been holding it in since Tuesday!
+  Edie (excited): Then you must be nearly ready!
+  Edie (confused): Why?
+  [camera extreme Hen]
+  Hen (scared, whisper): Because it isn't a door for getting in.
+  [sound knock]
+  Edie (scared, listen): Something is knocking. From below.
+  Hen (panic): Oh no. I need to sit down.
+  Edie (panic): Don't you dare!

@@ -1,0 +1,41 @@
+# TITLE: My crystal ball put me on hold
+# DESCRIPTION: Madame Oola tries to look into the future. The future is busy, and she is number four in the line. Original story. Animated by computer, with a computer voice. #shorts #fortuneteller #funny #magic #animation
+# TAGS: shorts, fortune teller, funny, magic, animation, comedy, scary story, blocky animation, 3d animation, twist ending
+TITLE: Please Hold
+MODE: blocky
+MUSIC: funny
+CAST:
+  Oola: woman, long black hair, purple robe, tan skin, voice=bf_isabella*1.0
+  Kip: man, spiky brown hair, blue shirt, light skin, voice=am_puck*1.04
+  Line: ghost, voice only, voice=af_nova*1.0
+SCENE: attic, night
+  [Oola at right] [Kip at left] [Oola holds glowphone]
+  Oola (serious, openarms): Great crystal! Show this man his future!
+  Line: Thank you for calling the future. You are number four in the queue.
+  [camera zoompunch Kip]
+  Kip (confused): Is it meant to do that?
+  Oola (embarrassed): It's the evening. Everybody wants to know about tomorrow.
+  Line: For love, say love. For money, say money. For doom, please stay on the line.
+  Kip (scared): I didn't say anything!
+  Line: You have chosen doom.
+SCENE: attic, spooky night
+  [Oola at right] [Kip at left] [music tense]
+  Kip (panic, shake): Go back! Press back!
+  Oola (worried): I can't. It only goes forward.
+  Line: Your doom is important to us.
+  Kip (scared, beg): Can I talk to a real person?
+  Line: One moment. I'm putting you through to someone who knows you.
+  [camera extreme Kip]
+  Kip (shocked): That's my own voice.
+  Narrator: And the man on the other end said, hello Kip, this is Kip. I've been waiting forty years for this call.
+SCENE: attic, spooky night
+  [Oola at right] [Kip at left] [music mystery]
+  Kip (excited, listen): It's me! What do I need to know?
+  Narrator: And old Kip said, listen carefully. This is the most important thing. Never, ever...
+  [sound pop] [light dark]
+  Line: Your call has ended. Would you like to rate the future?
+  Kip (furious, scream): No! Call him back!
+  [music funny]
+  Oola (guilty, reach): That will be another ten pounds.
+  [camera push Kip]
+  Kip (sad, sigh): I bet it was that.

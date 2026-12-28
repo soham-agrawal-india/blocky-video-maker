@@ -1,0 +1,44 @@
+# TITLE: These footprints are walking in front of me
+# DESCRIPTION: Ida follows footprints in the snow. They fit her boots. She has not made them yet. Original story. Animated by computer, with a computer voice. #shorts #scarystory #snow #funny #animation
+# TAGS: shorts, scary story, snow, funny, animation, winter, mystery, blocky animation, 3d animation, twist ending
+TITLE: The Footprints Go First
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Ida: woman, pony ginger hair, red coat, scarf white, pale skin, voice=bf_emma*1.02
+  Bo: man, short black hair, blue coat, beanie yellow, brown skin, voice=am_puck*1.03
+SCENE: snowfield, day
+  [Ida at left] [Bo at right]
+  Ida (scared, point): Bo, look. My footprints. They're in front of me.
+  Bo (laughing): Footprints go behind you, Ida.
+  Ida (worried, lookdown): I know where they go! These go up the hill. And I haven't been up the hill.
+  [camera close Bo]
+  Bo (confused, crouch): Same boots. Same missing heel.
+  Ida (scared): So I'm going to walk up there. In a minute.
+  Bo (smug, shrug): Easy. Just don't.
+  Ida (worried): Can I do that? Can I just not?
+  Bo (happy): You're the boss of your own feet!
+SCENE: snowfield, evening
+  [Ida at left] [Bo at right] [music tense]
+  Narrator: So she didn't. She stood very still for one whole hour.
+  Ida (proud, crossarms): See? I decide where I go.
+  Bo (worried, point): Ida. There are more of them now.
+  Ida (confused): More of mine?
+  [camera extreme Bo]
+  Bo (scared): No. Mine. And mine are much further apart.
+  Ida (confused, think): What does that mean?
+  Bo (panic): It means I was running.
+  Ida (scared, whisper): Bo. What were you running from?
+SCENE: snowfield, spooky night
+  [Ida at left] [Bo at right] [music spooky]
+  [sound boom] [light shake]
+  Narrator: Then something behind them put its foot down.
+  Ida (shocked, gasp): How far do your footprints go?
+  Bo (scared, lookaround): Is this really the time?
+  Ida (angry): It is exactly the time!
+  Bo (panic, point): All the way to the cabin!
+  Ida (hopeful): And mine?
+  [camera push Bo]
+  Bo (guilty, lookdown): Yours stop at that tree.
+  Ida (furious, stomp): Then I am climbing that tree!
+  Narrator: It was a very good plan. There were already scratches at the top.

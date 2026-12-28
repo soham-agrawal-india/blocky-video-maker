@@ -1,0 +1,39 @@
+# TITLE: The library books are gossiping about you
+# DESCRIPTION: At night the books talk about the people who read them. Tonight Wren is still inside, and they are talking about her. Original story. Animated by computer, with a computer voice. #shorts #books #library #funny #animation
+# TAGS: shorts, books, library, funny, animation, scary story, reading, blocky animation, 3d animation, twist ending
+TITLE: They Read You Too
+MODE: blocky
+MUSIC: mystery
+CAST:
+  Wren: woman, bun, black hair, yellow jumper, light skin, glasses, voice=af_sarah*1.02
+  Atlas: ghost, voice only, voice=bm_george*0.86
+  Diary: ghost, voice only, voice=bf_emma*1.1
+SCENE: library, night
+  [Wren at table] [Wren holds book]
+  Diary: She's skipping again. She always skips the sad parts.
+  [camera zoompunch Wren]
+  Wren (scared, lookaround): Who said that?
+  Atlas: Shh! This is a library.
+  Wren (shocked, whisper): Are you the books?
+  Diary: You read us all day, dear. Did you think we couldn't read you?
+SCENE: library, spooky night
+  [Wren at center] [music funny]
+  Wren (embarrassed): What do you say about me?
+  Atlas: You fold the corners. You eat toast. You cried on page ninety, and I had to dry out.
+  Diary: He was wrinkled for a week.
+  Wren (guilty): Sorry.
+  Diary: And you never, ever read the last page.
+  [camera close Wren]
+  Wren (sad, sigh): I don't like it when things end.
+  Atlas: We know. We've been very worried about it.
+  Wren (confused): Worried? Why?
+SCENE: library, spooky night
+  [Wren at center] [Wren holds book] [music spooky]
+  Diary: Because of that one. The thin one, in your hand.
+  Wren (confused, read): It has my name on it.
+  Atlas: Please, don't read the end.
+  [camera low Wren]
+  Wren (scared): It says, she stood in the library and she turned to the last page.
+  [pause 0.4]
+  Wren (happy, shrug): Well. Good thing I never do.
+  Narrator: She put it back on the shelf. She is ninety-six now, and she is still in the middle.

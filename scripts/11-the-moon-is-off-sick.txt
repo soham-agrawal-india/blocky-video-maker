@@ -1,0 +1,43 @@
+# TITLE: The moon has called in sick
+# DESCRIPTION: Ada works nights in space. Tonight the moon has a cold, and somebody has to stand in for it. Original story. Animated by computer, with a computer voice. #shorts #moon #space #funny #animation
+# TAGS: shorts, moon, space, funny, animation, scary story, comedy, blocky animation, 3d animation, twist ending
+TITLE: The Moon Is Off Sick
+MODE: blocky
+MUSIC: funny
+CAST:
+  Ada: woman, bun, black hair, white suit, dark skin, voice=af_heart*1.03
+  Rex: man, spiky blond hair, orange suit, light skin, voice=am_fenrir*1.02
+  Moon: ghost, voice only, voice=bf_isabella*0.85
+SCENE: space, night
+  [Ada at left] [Ada phone] [Rex at right]
+  Moon: Hello. It's the moon. I can't come in tonight.
+  Ada (shocked): You can't call in sick! You're the moon!
+  Moon: I've got a terrible cold. I'm all full.
+  [camera close Rex]
+  Rex (panic): Without a moon there's no tide! And the owls will bump into things!
+  Moon: Find somebody round.
+  [sound boom]
+  Ada (worried): She hung up.
+SCENE: space, night
+  [Ada at left] [Rex at right] [music mystery]
+  Narrator: They tried a dinner plate. They tried a cheese. Then Ada looked at Rex.
+  [camera extreme Ada]
+  Ada (mischief): Rex. How round is your helmet?
+  Rex (scared, backaway): Oh no. No, no, no.
+  Ada (happy, point): Just float outside and glow a little.
+  Rex (worried): What if somebody wishes on me?
+  Rex (worried): I'm not qualified!
+  Ada (happy, shrug): That's stars. You're fine.
+SCENE: space, spooky night
+  [Ada at left] [music warm]
+  Narrator: So Rex went outside. He shone all night. Nobody on earth noticed a thing.
+  Ada (proud, phone): Rex! You were wonderful! You can come in now!
+  [pause 0.4]
+  [music spooky]
+  Ada (confused): Rex?
+  Ada (worried, lookaround): Rex, say something.
+  Moon: Ada, dear. I feel much better. But who is that in my place?
+  [camera low Ada]
+  Ada (worried): That's Rex. He's only for one night.
+  [camera extreme Ada]
+  Moon: Then why does he have eleven wolves in the kitchen?

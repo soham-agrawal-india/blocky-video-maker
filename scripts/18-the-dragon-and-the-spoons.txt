@@ -1,0 +1,39 @@
+# TITLE: This dragon is allergic to gold
+# DESCRIPTION: A knight goes to steal the dragon gold. The dragon begs her to take it all. It makes him sneeze. Original story. Animated by computer, with a computer voice. #shorts #dragon #knight #funny #animation
+# TAGS: shorts, dragon, knight, funny, animation, fantasy, comedy, blocky animation, 3d animation, twist ending
+TITLE: Allergic to Gold
+MODE: blocky
+MUSIC: adventure
+CAST:
+  Brina: woman, pony red hair, silver top, light skin, voice=af_nova*1.02
+  Smog: big monster, dark red, voice=am_onyx*0.86
+SCENE: cave, night
+  [Smog at right] [Brina at left] [Brina holds sword]
+  Brina (angry, heropose): Dragon! I have come to steal your gold!
+  Smog (happy): Oh, please do! Take it! Take all of it!
+  [camera close Brina]
+  Brina (confused): You're meant to fight me.
+  Smog (sad, sulk): I'm allergic. I've had a rash since the year nine hundred.
+  Brina (shocked): A dragon who's allergic to gold?
+  Smog (embarrassed): Mum was so disappointed. Ah. Ah. Ah.
+  [Smog sneeze] [sound boom] [light shake]
+SCENE: cave, spooky night
+  [Smog at right] [Brina at left] [music funny]
+  Brina (worried, cough): Those were my eyebrows.
+  Smog (embarrassed): They'll grow back. Mine didn't.
+  Smog (guilty): Sorry. I've always wanted to collect something else.
+  Brina (happy, think): Like what?
+  [camera push Smog]
+  Smog (dreamy): Spoons.
+  Brina (laughing): Spoons?
+  Smog (happy, clap): Little ones! Big ones! The ones with holes! You could bring me spoons, and I'll give you gold!
+  Brina (excited, handshake): Deal!
+SCENE: castle, day
+  [Brina at left] [Smog at right] [music happy]
+  Narrator: In one year, Brina was the richest woman in the land. And nobody could eat soup.
+  Brina (worried): Smog, the king has sent an army.
+  Smog (scared): For the gold?
+  Brina (serious, shake): For the spoons.
+  [music tense] [camera extreme Smog]
+  Smog (furious, stomp): Then let them come!
+  Narrator: And that is how the Great Pudding War began.

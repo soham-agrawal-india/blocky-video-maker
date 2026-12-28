@@ -1,0 +1,48 @@
+# TITLE: The castle gate only opens for a good joke
+# DESCRIPTION: Nobody has made the castle gate laugh for 300 years. Pip has one joke left, and it is a terrible one. Original story. Animated by computer, with a computer voice. #shorts #joke #castle #funny #animation
+# TAGS: shorts, joke, castle, funny, animation, comedy, knock knock, blocky animation, 3d animation, twist ending
+TITLE: Knock Knock
+MODE: blocky
+MUSIC: funny
+CAST:
+  Pip: kid boy, curly ginger hair, green tunic top, light skin, freckles
+  Gate: big monster, grey, voice=am_onyx*0.82
+  Knight: man, short brown hair, silver top, tan skin, beard, voice=bm_george*1.0
+SCENE: castle, day
+  [Gate at center] [Pip at left] [Knight at right]
+  Gate (bored): Three hundred years, and nobody has made me laugh. No joke, no door.
+  Knight (proud, bow): What do you call a knight with no horse?
+  Pip (happy, whisper): Ooh, that's a good one.
+  Gate (cold): Tired. I've heard it. Next.
+  [sound boom] [light shake]
+  [Knight fall]
+  [camera close Pip]
+  Pip (scared): What happens if I'm not funny?
+  Knight (sad): My mother always laughs at that one.
+  Gate (evil): Ask the last man. He is a very small rug now.
+SCENE: castle, evening
+  [Gate at center] [Pip at left] [music tense]
+  Pip (scared, shiver): Um. Knock knock.
+  Gate (confused): What?
+  Pip (worried): You have to say, who's there.
+  Gate (suspicious): I am a gate. I always ask who's there. It's my job.
+  Pip (happy, bounce): Then you're really good at this one!
+  Gate (proud): I have been practising since the year seventeen hundred.
+  Gate (confused, think): Who's there?
+  Pip (happy): You.
+  Gate (confused): You who?
+SCENE: castle, evening
+  [Gate at center] [Pip at left] [music happy]
+  Pip (excited, wave): Yoo hoo to you too!
+  [pause 0.4]
+  Gate (laughing, laugh): Oh! Oh, that's awful! That's so bad!
+  [light shake]
+  Narrator: The gate laughed until it came right off the wall.
+  Pip (happy, cheer): So I can go in?
+  Gate (happy): Of course! Oh. One small thing.
+  Pip (happy): What is it?
+  [music spooky] [camera extreme Gate]
+  Gate (embarrassed): I wasn't there to keep people out.
+  [sound boom] [light shake]
+  Pip (scared, lookaround): Then what were you keeping in?
+  Gate (guilty): He doesn't like jokes at all.
