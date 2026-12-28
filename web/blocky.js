@@ -4,9 +4,10 @@ import {RenderPass} from '/vendor/js/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from '/vendor/js/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from '/vendor/js/addons/postprocessing/OutputPass.js';
 import {drawCaption,titleCard} from './lib/captions.js';
-import {Actor,box,label} from './lib/rig.js';
+import {Actor,box,label,mat} from './lib/rig.js';
 import {MOTIONS,LENGTH,STAY} from './lib/motions.js';
 import {buildPlace,PROPS} from './lib/places.js';
+import {toyshop} from './lib/lively.js';
 import {shot} from './lib/cameras.js';
 import {post,clamp,smooth,noise,env,rnd,lerp,back,hash} from './lib/util.js';
 async function main(){
@@ -19,6 +20,7 @@ const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W/H,.05,140),P=
 const mark=k=>Array.isArray(k)?{x:k[0],z:k[1],y:k[2]||0}:(m=>({x:m[0],z:m[1],y:m[2]||0}))(P.marks[k]||P.marks.center);
 const cast={};for(const a of S.actors){for(const k of a.keys)if(k.mark!=null){const m=mark(k.mark);k.x=m.x+(k.dx||0);k.z=m.z+(k.dz||0);k.y=m.y}const c=cast[a.id]=new Actor(a.id,a.look);c.S=a;scene.add(c.root);c.props=(a.holds||[]).map(h=>{const g=(PROPS[h.prop]||PROPS.box)();g.visible=false;(h.hand==='l'?c.J.lH:c.J.rH).add(g);return{...h,g}});c.holding=t=>c.props.some(h=>t>=h.t0&&t<h.t1)}
 const where=(id,t)=>{const a=cast[id];if(a){const p=a.root.position;return{x:p.x,z:p.z,y:p.y+a.headY-(a.sat||0)}}if(id==='camera')return{x:cam.position.x,y:cam.position.y,z:cam.position.z};if(P.marks[id]){const m=mark(id);return{x:m.x,y:m.y+1,z:m.z}}return id==='up'?{x:0,y:6,z:1}:null};
+const lively=S.opt?.lively==='on';if(lively)for(const a of Object.values(cast))a.lively=true;const toys=lively&&S.place==='toyshop'?toyshop(P,scene,S,{Actor,box,mat},where):null;
 const F=S.fx||[],on=(n,t)=>F.some(f=>f.name===n&&t>=f.t0&&t<f.t1);
 // weather and bits
 const parts=[];const mk=(n,make)=>{const g=new THREE.Group();scene.add(g);const r=rnd(S.place+n.length),L=[];for(let i=0;i<n;i++){const m=make(r,i);g.add(m);L.push({m,a:r(),b:r(),c:r()})}g.visible=false;return{g,L}};
@@ -50,6 +52,7 @@ function setup(t){
  P.dim=L;P.lamps.forEach(l=>{if(!P.marks.fire||L<1)l.intensity=l.userData.base*L});const tint=TINT[Object.keys(TINT).find(k=>on(k,t))];P.tint=tint;[P.hemi,P.key,P.fill].forEach((l,i)=>l.intensity=P.base[i]*(P.inside?lerp(.32,1,L):lerp(.6,1,L)));P.hemi.color.set(tint?tint[0]:P.hc||(P.hc='#'+P.hemi.color.getHexString()));P.key.color.set(tint?tint[1]:P.kc||(P.kc='#'+P.key.color.getHexString()));
  for(const k in P.doors||{}){let o=0;for(const f of F)if(f.door===k||(f.door===true&&k==='door')){if(f.name==='opendoor'&&t>=f.t0)o=back((t-f.t0)/.5);if(f.name==='closedoor'&&t>=f.t0)o=1-smooth((t-f.t0)/.22)}P.doors[k].rotation.y=o*1.75}
  for(const a of Object.values(cast)){a.pose(t,a.S,where);for(const h of a.props)h.g.visible=t>=h.t0&&t<h.t1}
+ toys?.update(t);
  scene.updateMatrixWorld(true);
  // these always hang or stand straight, whatever the hand does
  for(const a of Object.values(cast))for(const h of a.props)if(h.g.visible&&UPRIGHT.has(h.prop)){h.g.parent.getWorldQuaternion(QQ).invert();h.g.quaternion.copy(QQ);h.g.userData.tick?.(t);h.g.rotateY(a.root.rotation.y);h.g.rotateZ(.05*Math.sin(t*2.3));h.g.updateMatrixWorld(true)}

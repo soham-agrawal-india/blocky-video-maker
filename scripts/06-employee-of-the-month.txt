@@ -33,6 +33,7 @@ SCENE: shop, day
   Walter (happy, wave): I hear it's lovely! I hear it's big!
   [Walter leaves]
   [music spooky]
+  [camera medium Zoe]
   Narrator: The door closed. And Zoe read rule nine again.
   [camera extreme Zoe]
   Zoe (scared, whisper): Oh no.

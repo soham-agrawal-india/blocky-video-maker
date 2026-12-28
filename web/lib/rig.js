@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import {RoundedBoxGeometry} from '/vendor/js/addons/geometries/RoundedBoxGeometry.js';
 import {clamp,lerp,smooth,hash,noise,at,env,back} from './util.js';
 import {MOTIONS} from './motions.js';
+import {punch,liven} from './lively.js';
 const geo=new Map();
 export function rbox(w,h,d,r=.06){const k=[w,h,d,r].join();if(!geo.has(k))geo.set(k,new RoundedBoxGeometry(w,h,d,3,Math.min(r,w/2.01,h/2.01,d/2.01)));return geo.get(k)}
 const mats=new Map();
@@ -136,11 +137,12 @@ export class Actor{
    const bt=noise(u*1.7,talk.t0),b2=noise(u*2.3,talk.t0+3);p.nx+=.07*bt-.02;p.nz+=.05*b2;p.ny+=.06*noise(u*1.1,7);p.sy+=.05*b2;
    if(!(S.acts||[]).some(a=>t>=a.t0-.1&&t<=a.t1&&a.name!=='sit'&&a.name!=='nod'&&a.name!=='shake')&&!(this.holding&&this.holding(t))){const g=smooth(u/.3)*smooth((talk.t1-t)/.3)*(1-go*.8),k=Math.floor(u/1.5+talk.t0)%3,q=.5+.5*Math.sin(u*4.2);if(k===0)add({rx:-.55-.25*q,re:-1.25+.35*q,rz:.16,rh:-.2},g);else if(k===1)add({lx:-.5-.25*q,le:-1.2+.3*q,lz:.18,rx:-.35-.15*q,re:-1.0,rz:.18},g);else add({lx:-.55-.2*q,le:-1.3+.4*q,lz:.2},g)}}
   // gestures
-  let sit=0;for(const m of S.acts||[]){const f=MOTIONS[m.name];if(!f)continue;const w=m.hold?smooth((t-m.t0)/.25)*(t>m.t1?0:1)*smooth((m.t1-t)/.25+(m.last?9:0)):env(t,m.t0,m.t1,Math.min(.2,(m.t1-m.t0)*.3),Math.min(.26,(m.t1-m.t0)*.35));if(w<=0)continue;const q=f(t-m.t0,m.t1-m.t0,p,face,m)||{};add(q,w);if(q.face)for(const k in q.face)face[k]=lerp(face[k]||0,q.face[k],w);if(m.name==='sit')sit=w}
+  let sit=0;for(const m of S.acts||[]){const f=MOTIONS[m.name];if(!f)continue;const w=m.hold?smooth((t-m.t0)/.25)*(t>m.t1?0:1)*smooth((m.t1-t)/.25+(m.last?9:0)):env(t,m.t0,m.t1,Math.min(.2,(m.t1-m.t0)*.3),Math.min(.26,(m.t1-m.t0)*.35));if(w<=0)continue;const q=f(t-m.t0,m.t1-m.t0,p,face,m)||{};add(q,this.lively?punch(m,t,w):w);if(q.face)for(const k in q.face)face[k]=lerp(face[k]||0,q.face[k],w);if(m.name==='sit')sit=w}
   // look: eyes and head follow a target
   let look=null;for(const l of S.looks||[])if(l.t<=t)look=l;
   if(look&&look.at&&world){const q=world(look.at,t);if(q){const dx=q.x-x,dz=q.z-z,dy=q.y-(y+this.headY);let yaw=Math.atan2(dx,dz)-ry;yaw=((yaw+Math.PI)%6.28318+6.28318)%6.28318-Math.PI;const w=smooth((t-look.t)/.28),yy=clamp(yaw,-1,1);p.ny+=yy*.5*w*(1-Math.min(1,go*.5));p.nx+=clamp(-Math.atan2(dy,Math.hypot(dx,dz)),-.5,.6)*.7*w;face.gx+=clamp(yaw*1.1,-1,1)*.75*w;face.gy+=clamp(-dy*.6,-1,1)*w}}
   face.gx+=noise(t*.7+id,9)*.12;
+  if(this.lively)liven(p,face,{t,talk,acts:S.acts||[],te,emo,go,phase,id,k:this.kind==='person'?1:.6});
   // blink
   const n=Math.floor((t+id)/2.9),bt=n*2.9-id+hash(n+this.id)*2.2,q=Math.abs(t-bt-.07)/.085;if(q<1&&emo!=='laughing'&&emo!=='dead')face.open*=1-(1-q*q)*.99;
   this.face.draw(face);

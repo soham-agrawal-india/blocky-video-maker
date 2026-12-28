@@ -114,7 +114,7 @@ def parse(text):
         if m:
             incast = False; bits = [b.strip() for b in m.group(1).split(",")]; opt = {}
             for b in bits[1:]:
-                k = re.match(r"^(board|floor|sign|painting|wall|picture|seed)\s*=\s*(.*)$", b)
+                k = re.match(r"^(board|floor|sign|painting|wall|picture|seed|lively)\s*=\s*(.*)$", b)
                 if k: opt[k.group(1)] = k.group(2)
             scene = {"place": bits[0] or "livingroom", "time": next((b for b in bits[1:] if re.search(r"day|night|evening|sunset|dawn|dusk|morning|spooky|dark", b)), "day"), "opt": opt, "items": [], "desc": m.group(1)}
             scenes.append(scene); continue
@@ -391,7 +391,7 @@ def direct(sc, fps=30, tall=True):
             a["out"] = min(a["out"], end + 1); [a.pop(q, None) for q in ("busy", "pos", "ry")]
         for f in fx: f["t1"] = min(f["t1"], end + 1)
         scenes.append({"place": s["place"], "time": s["time"], "opt": s["opt"], "t0": round(start, 4), "t1": end, "actors": list(A.values()), "shots": shots, "fx": fx, "cards": [c for c in cards if c["scene"] == si],
-                       "moods": s.get("moods", []), "fadein": .25 if si else 0, "fadeout": 0 if si < len(sc["scenes"]) - 1 else .35})
+                       "moods": s.get("moods", []), **({"hear": [[w["s"], re.sub(r"\W", "", w["w"]).lower()] for w in words if start <= w["s"] < end]} if s["opt"].get("lively") else {}), "fadein": .25 if si else 0, "fadeout": 0 if si < len(sc["scenes"]) - 1 else .35})
         t = end
     return {"title": sc["title"], "mode": sc["mode"], "dur": round(t, 4), "fps": fps, "scenes": scenes, "words": words, "sfx": sorted(sfx),
             "voice": [[i["t0"], i["wav"]] for s in sc["scenes"] for i in s["items"] if "wav" in i], "music": sc["music"]}
