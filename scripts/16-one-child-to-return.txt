@@ -18,8 +18,9 @@ SCENE: toyshop, day
   [camera zoompunch Clerk]
   Clerk (shocked): What's wrong with him?
   Bruno (serious, countfingers): He dribbles. He threw me at a cat. And one ear has been in soup.
-  Max (guilty): It was only a small soup.
-  [camera medium Bruno]
+  [camera medium Max]
+  Max (worried, shrug): It was only a small soup.
+  [camera close Bruno]
   Bruno (sad): I smelled of leeks for a month.
 SCENE: toyshop, day
   [Clerk at left] [Bruno at right] [Max at center] [music mystery]

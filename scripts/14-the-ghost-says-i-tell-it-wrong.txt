@@ -11,6 +11,7 @@ CAST:
 SCENE: forest, night
   [Finn at left] [Lila at right]
   Finn (evil, whisper): And then the headless lady screamed, and she ate all nine children!
+  [camera medium Lila]
   Agnes: I did not!
   [camera zoompunch Finn]
   Finn (shocked): Lila, was that you?
