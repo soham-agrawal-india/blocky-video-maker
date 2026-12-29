@@ -10,8 +10,8 @@ Open <https://github.com/settings/emails> and switch on **Keep my email addresse
 ## What happens by itself
 
 - Every **Tuesday and Friday at 11:07** (India time) GitHub takes the next unused script from the folder `scripts`, makes the Short, checks it and publishes it under **Releases**. It is ready about 1 hour later.
-- At **13:37** it looks again. If the first run failed or never started, it tries again. If the Short is already there, it does nothing.
-- GitHub can start a planned run late, or skip one when it is very busy. That is normal.
+- At **13:37, 15:37 and 17:37** it looks again. If no run worked yet, it tries again. If the Short is already there, it does nothing.
+- GitHub can start a planned run late, or skip one. If there is no new Short by the evening, press the button (see "Make a Short now"). The button has always worked.
 
 ## Check if it works (1 minute)
 

@@ -1,0 +1,14 @@
+name: Clock test
+# Temporary: shows whether GitHub starts timed runs in this repo. It does nothing else.
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "8,18,28,38,48,58 * * * *"
+      timezone: "Asia/Kolkata"
+permissions: {}
+jobs:
+  tick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: echo "Started by ${{ github.event.schedule }} at $(date -u)"
