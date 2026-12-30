@@ -11,11 +11,11 @@ Open <https://github.com/settings/emails> and switch on **Keep my email addresse
 
 - Every **Tuesday and Friday at 11:07** (India time) GitHub takes the next unused script from the folder `scripts`, makes the Short, checks it and publishes it under **Releases**. It is ready about 1 hour later.
 - At **13:37, 15:37 and 17:37** it looks again. If no run worked yet, it tries again. If the Short is already there, it does nothing.
-- GitHub can start a planned run late, or skip one. If there is no new Short by the evening, press the button (see "Make a Short now"). The button has always worked.
+- **GitHub often starts planned runs late.** The first one came about 6 hours after its last planned time and was ready after midnight. So look on **Wednesday and Saturday morning**. If there is no new Short by then, press the button (see "Make a Short now").
 
 ## Check if it works (1 minute)
 
-1. Open the repo and look at **Releases** on the right. The newest one should be from the last Tuesday or Friday.
+1. Open the repo and look at **Releases** on the right. The newest one should be from the last Tuesday or Friday, or from the night after it.
 2. Open it. All checks should have a green ✅. Look at the 12 pictures and play the `.mp4`.
 3. No new Release? Open the **Issues** tab. A failed run writes there what went wrong and the likely fix.
 4. No issue either? Open the **Actions** tab. Yellow = still working, green = done, red = failed, nothing = GitHub skipped it. Then press the button (next part).

@@ -1,7 +1,7 @@
 name: Make a Short
 on:
   schedule:
-    # UTC times. India is 5 hours 30 minutes later. The later ones do nothing if today's Short is already made.
+    # UTC times. India is 5 hours 30 minutes later. The later ones do nothing if this turn's Short is already made.
     - cron: "37 5 * * 2,5"      # Tuesday and Friday, 11:07 in India
     - cron: "7 8 * * 2,5"       # 13:37 in India
     - cron: "7 10 * * 2,5"      # 15:37 in India
@@ -33,8 +33,10 @@ jobs:
       - name: Is there something to do?
         id: todo
         run: |
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$(jq -r '.last_planned // ""' done.json)" = "$(date +%F)" ]; then
-            echo "Today's Short is already made."; echo "go=no" >> "$GITHUB_OUTPUT"
+          # GitHub may start a planned run many hours late, even after midnight. So a Short made today or yesterday counts.
+          fresh=$(jq -r --arg t "$(date +%F)" 'def day: strptime("%Y-%m-%d") | mktime / 86400; (.last_planned // "") as $l | if $l == "" then "no" elif (($t | day) - ($l | day)) < 2 then "yes" else "no" end' done.json)
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$fresh" = yes ]; then
+            echo "This turn's Short is already made."; echo "go=no" >> "$GITHUB_OUTPUT"
           else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.todo.outputs.go == 'yes'
